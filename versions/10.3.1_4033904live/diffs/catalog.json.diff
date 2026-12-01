@@ -1,0 +1,266 @@
+--- a/catalog.json
++++ b/catalog.json
+@@ -92716,7 +92716,18 @@
+         "price": 400
+       }
+     ],
+-    "eventCostList": [],
++    "eventCostList": [
++      {
++        "cost": [
++          {
++            "currencyId": "Cells",
++            "price": 280
++          }
++        ],
++        "endDate": "2027-01-05T16:00:00",
++        "startDate": "2026-12-08T16:00:00"
++      }
++    ],
+     "id": "K21_W016",
+     "metaData": {
+       "availablePeriods": [
+@@ -92741,6 +92752,16 @@
+       "rarity": "VeryRare",
+       "releaseDate": "2024-12-05T16:00:00",
+       "releaseDateInMs": 1733414400000,
++      "temporaryDiscounts": [
++        {
++          "currencyId": "Cells",
++          "discountPercentage": 0.3000001,
++          "endDate": "2027-01-05T16:00:00",
++          "endDateInMs": 1799164800000,
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
++        }
++      ],
+       "type": "Weapon"
+     },
+     "nonSecure": false,
+@@ -126759,7 +126780,7 @@
+       "base_itemId": "K44_Head01_WinterEvent2024",
+       "character": "K44",
+       "entitledByDefault": false,
+-      "eventID": "Winter2024",
++      "eventID": "Winter2026",
+       "limitedTimeEndDate": "2027-01-05T16:00:00",
+       "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "Uncommon",
+@@ -178337,6 +178358,12 @@
+       "item"
+     ],
+     "consumable": false,
++    "defaultCost": [
++      {
++        "currencyId": "Cells",
++        "price": 250
++      }
++    ],
+     "eventCostList": [],
+     "id": "S054_Torso008",
+     "metaData": {
+@@ -178344,21 +178371,23 @@
+         {
+           "endDate": "2027-01-06T16:00:00",
+           "endDateInMs": 1799251200000,
+-          "startDate": "2018-06-12T00:00:00",
+-          "startDateInMs": 1528761600000
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
+         }
+       ],
+       "base_itemId": "S054_Torso008",
+       "character": "S54",
+       "entitledByDefault": false,
++      "limitedTimeEndDate": "2027-01-06T16:00:00",
++      "limitedTimeEndDateInMs": 1799251200000,
+       "rarity": "Rare",
+-      "releaseDate": "2018-06-12T00:00:00",
+-      "releaseDateInMs": 1528761600000,
++      "releaseDate": "2026-12-08T16:00:00",
++      "releaseDateInMs": 1796745600000,
+       "type": "Torso"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": false,
++    "purchasable": true,
+     "unique": true
+   },
+   {
+@@ -183245,7 +183274,18 @@
+         "price": 7200
+       }
+     ],
+-    "eventCostList": [],
++    "eventCostList": [
++      {
++        "cost": [
++          {
++            "currencyId": "Cells",
++            "price": 280
++          }
++        ],
++        "endDate": "2027-01-05T16:00:00",
++        "startDate": "2026-12-03T16:00:00"
++      }
++    ],
+     "id": "S23_Head030",
+     "metaData": {
+       "availablePeriods": [
+@@ -183270,6 +183310,16 @@
+       "rarity": "VeryRare",
+       "releaseDate": "2024-12-12T16:00:00",
+       "releaseDateInMs": 1734019200000,
++      "temporaryDiscounts": [
++        {
++          "currencyId": "Cells",
++          "discountPercentage": 0.3000001,
++          "endDate": "2027-01-05T16:00:00",
++          "endDateInMs": 1799164800000,
++          "startDate": "2026-12-03T16:00:00",
++          "startDateInMs": 1796313600000
++        }
++      ],
+       "type": "Head"
+     },
+     "nonSecure": false,
+@@ -281286,9 +281336,20 @@
+       {
+         "currencyId": "Shards",
+         "price": 4500
++      }
++    ],
++    "eventCostList": [
++      {
++        "cost": [
++          {
++            "currencyId": "Cells",
++            "price": 175
++          }
++        ],
++        "endDate": "2027-01-05T16:00:00",
++        "startDate": "2026-12-01T16:00:00"
+       }
+     ],
+-    "eventCostList": [],
+     "id": "US_Torso011",
+     "metaData": {
+       "availablePeriods": [
+@@ -281313,6 +281374,16 @@
+       "rarity": "Rare",
+       "releaseDate": "2021-05-14T15:00:00",
+       "releaseDateInMs": 1621004400000,
++      "temporaryDiscounts": [
++        {
++          "currencyId": "Cells",
++          "discountPercentage": 0.3000001,
++          "endDate": "2027-01-05T16:00:00",
++          "endDateInMs": 1799164800000,
++          "startDate": "2026-12-01T16:00:00",
++          "startDateInMs": 1796140800000
++        }
++      ],
+       "type": "Torso"
+     },
+     "nonSecure": false,
+@@ -286907,25 +286978,35 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "Cells",
+-        "price": 50
++        "currencyId": "WinterEventCurrency",
++        "price": 100
+       }
+     ],
+     "eventCostList": [],
+     "id": "WAF_004",
+     "metaData": {
++      "availablePeriods": [
++        {
++          "endDate": "2027-01-05T16:00:00",
++          "endDateInMs": 1799164800000,
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
++        }
++      ],
+       "base_itemId": "WAF_004",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2025",
++      "eventID": "Winter2026",
++      "limitedTimeEndDate": "2027-01-05T16:00:00",
++      "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-01T16:00:00",
+-      "releaseDateInMs": 1796140800000,
++      "releaseDate": "2026-12-08T16:00:00",
++      "releaseDateInMs": 1796745600000,
+       "type": "Charm"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": false,
++    "purchasable": true,
+     "unique": true
+   },
+   {
+@@ -287552,8 +287633,8 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "Cells",
+-        "price": 150
++        "currencyId": "WinterEventCurrency",
++        "price": 100
+       }
+     ],
+     "eventCostList": [],
+@@ -287563,24 +287644,24 @@
+         {
+           "endDate": "2027-01-05T16:00:00",
+           "endDateInMs": 1799164800000,
+-          "startDate": "2026-12-01T16:00:00",
+-          "startDateInMs": 1796140800000
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
+         }
+       ],
+       "base_itemId": "WAF_BNR_08",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2025",
++      "eventID": "Winter2026",
+       "limitedTimeEndDate": "2027-01-05T16:00:00",
+       "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-01T16:00:00",
+-      "releaseDateInMs": 1796140800000,
++      "releaseDate": "2026-12-08T16:00:00",
++      "releaseDateInMs": 1796745600000,
+       "type": "Banner"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": false,
++    "purchasable": true,
+     "unique": true
+   },
+   {
+@@ -364250,6 +364331,7 @@
+         "overrideDefaults": true,
+         "type": "EStoreSpecialPackImageType::ComposedImage"
+       },
++      "imagePath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Gelato/T_UI_SpecialPack_UglySweaters.T_UI_SpecialPack_UglySweaters",
+       "minNumberOfUnownedForPurchase": 1,
+       "sortOrder": 2400,
+       "specialPackTitle": {
+@@ -442826,6 +442908,7 @@
+       "OK_Mask017",
+       "OK_Body017",
+       "OK_W017",
++      "S23_Head030",
+       "S24_Head006",
+       "S24_Torso006",
+       "S24_Legs006",

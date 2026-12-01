@@ -1,0 +1,94 @@
+--- a/catalog.json
++++ b/catalog.json
+@@ -286978,25 +286978,35 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "Cells",
+-        "price": 50
++        "currencyId": "WinterEventCurrency",
++        "price": 100
+       }
+     ],
+     "eventCostList": [],
+     "id": "WAF_004",
+     "metaData": {
++      "availablePeriods": [
++        {
++          "endDate": "2027-01-05T16:00:00",
++          "endDateInMs": 1799164800000,
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
++        }
++      ],
+       "base_itemId": "WAF_004",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2025",
++      "eventID": "Winter2026",
++      "limitedTimeEndDate": "2027-01-05T16:00:00",
++      "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-01T16:00:00",
+-      "releaseDateInMs": 1796140800000,
++      "releaseDate": "2026-12-08T16:00:00",
++      "releaseDateInMs": 1796745600000,
+       "type": "Charm"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": false,
++    "purchasable": true,
+     "unique": true
+   },
+   {
+@@ -287623,8 +287633,8 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "Cells",
+-        "price": 150
++        "currencyId": "WinterEventCurrency",
++        "price": 100
+       }
+     ],
+     "eventCostList": [],
+@@ -287634,24 +287644,24 @@
+         {
+           "endDate": "2027-01-05T16:00:00",
+           "endDateInMs": 1799164800000,
+-          "startDate": "2026-12-01T16:00:00",
+-          "startDateInMs": 1796140800000
++          "startDate": "2026-12-08T16:00:00",
++          "startDateInMs": 1796745600000
+         }
+       ],
+       "base_itemId": "WAF_BNR_08",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2025",
++      "eventID": "Winter2026",
+       "limitedTimeEndDate": "2027-01-05T16:00:00",
+       "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-01T16:00:00",
+-      "releaseDateInMs": 1796140800000,
++      "releaseDate": "2026-12-08T16:00:00",
++      "releaseDateInMs": 1796745600000,
+       "type": "Banner"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": false,
++    "purchasable": true,
+     "unique": true
+   },
+   {
+@@ -364321,6 +364331,7 @@
+         "overrideDefaults": true,
+         "type": "EStoreSpecialPackImageType::ComposedImage"
+       },
++      "imagePath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Gelato/T_UI_SpecialPack_UglySweaters.T_UI_SpecialPack_UglySweaters",
+       "minNumberOfUnownedForPurchase": 1,
+       "sortOrder": 2400,
+       "specialPackTitle": {

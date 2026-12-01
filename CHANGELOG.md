@@ -2,6 +2,24 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.1_4034776live](versions/10.3.1_4034776live/CHANGES.md)
+
+Built 2026-12-01 16:04 UTC · **+0** added · **~5** modified · **−8** removed
+
+- ~ [`catalog.json`](versions/10.3.1_4034776live/diffs/catalog.json.diff)
+- ~ [`contentSchedule.json`](versions/10.3.1_4034776live/diffs/contentSchedule.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4034776live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`gameplayTunables.json`](versions/10.3.1_4034776live/diffs/gameplayTunables.json.diff)
+- ~ [`recommendations.json`](versions/10.3.1_4034776live/diffs/recommendations.json.diff)
+- − `images/T_UI_ChapterBundle_Terrifier.png`
+- − `images/T_UI_CollectionBanner_Scooby_Doo.png`
+- − `images/T_UI_CollectionBanner_Terrifier.png`
+- − `images/T_UI_SpecialPack_NewPlayer_Killer.png`
+- − `images/T_UI_SpecialPack_NewPlayer_Survivor.png`
+- − `images/T_UI_SpecialPack_Scooby_Doo.png`
+- − `images/T_UI_SpecialPack_Terrifier.png`
+- − `images/T_UI_icon_Event_Map.png`
+
 ## [10.3.0_4034737live](versions/10.3.0_4034737live/CHANGES.md)
 
 Built 2026-12-01 16:01 UTC · **+0** added · **~2** modified · **−0** removed

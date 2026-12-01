@@ -21,7 +21,6 @@ These newer builds are live but their decryption key hasn't been published yet. 
 - `10.3.1_4034255live` · built 2026-12-01 14:55 UTC
 - `10.3.1_4033904live` · built 2026-12-01 14:20 UTC
 - `10.3.1_4031074live` · built 2026-11-30 16:57 UTC
-- `10.3.1_4027203live` · built 2026-11-27 14:46 UTC
 
 ## Browse
 
@@ -43,7 +42,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-659 versions tracked so far.
+660 versions tracked so far.
 
 ---
 

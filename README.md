@@ -18,6 +18,7 @@ An automatically updated archive of Dead by Daylight's **live** CDN content. Eve
 
 These newer builds are live but their decryption key hasn't been published yet. They'll appear here automatically once it is:
 
+- `10.3.1_4034420live` · built 2026-12-01 15:14 UTC
 - `10.3.1_4034255live` · built 2026-12-01 14:55 UTC
 - `10.3.1_4033904live` · built 2026-12-01 14:20 UTC
 - `10.3.1_4031074live` · built 2026-11-30 16:57 UTC

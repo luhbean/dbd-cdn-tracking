@@ -2,27 +2,16 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.1_4034776live` · built 2026-12-01 16:04 UTC
+**Latest version:** `10.3.1_4035562live` · built 2026-12-01 16:49 UTC
 
-[What changed](versions/10.3.1_4034776live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.1_4035562live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **5** modified · **8** removed, compared with `10.3.0_4034737live`.
+**0** added · **2** modified · **0** removed, compared with `10.3.1_4034776live`.
 
-- ~ [`catalog.json`](versions/10.3.1_4034776live/diffs/catalog.json.diff)
-- ~ [`contentSchedule.json`](versions/10.3.1_4034776live/diffs/contentSchedule.json.diff)
-- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4034776live/diffs/dynamicContent/DynamicContent.json.diff)
-- ~ [`gameplayTunables.json`](versions/10.3.1_4034776live/diffs/gameplayTunables.json.diff)
-- ~ [`recommendations.json`](versions/10.3.1_4034776live/diffs/recommendations.json.diff)
-- − `images/T_UI_ChapterBundle_Terrifier.png`
-- − `images/T_UI_CollectionBanner_Scooby_Doo.png`
-- − `images/T_UI_CollectionBanner_Terrifier.png`
-- − `images/T_UI_SpecialPack_NewPlayer_Killer.png`
-- − `images/T_UI_SpecialPack_NewPlayer_Survivor.png`
-- − `images/T_UI_SpecialPack_Scooby_Doo.png`
-- − `images/T_UI_SpecialPack_Terrifier.png`
-- − `images/T_UI_icon_Event_Map.png`
+- ~ [`catalog.json`](versions/10.3.1_4035562live/diffs/catalog.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4035562live/diffs/dynamicContent/DynamicContent.json.diff)
 
 ## Browse
 
@@ -44,7 +33,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-666 versions tracked so far.
+667 versions tracked so far.
 
 ---
 

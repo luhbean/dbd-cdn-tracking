@@ -9,6 +9,13 @@ Built 2026-12-01 15:30 UTC · **+0** added · **~2** modified · **−0** remove
 - ~ [`catalog.json`](versions/10.3.0_4034549live/diffs/catalog.json.diff)
 - ~ [`dynamicContent/DynamicContent.json`](versions/10.3.0_4034549live/diffs/dynamicContent/DynamicContent.json.diff)
 
+## [10.3.1_4034420live](versions/10.3.1_4034420live/CHANGES.md)
+
+Built 2026-12-01 15:14 UTC · **+0** added · **~2** modified · **−0** removed
+
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4034420live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`recommendations.json`](versions/10.3.1_4034420live/diffs/recommendations.json.diff)
+
 ## [10.3.1_4034255live](versions/10.3.1_4034255live/CHANGES.md)
 
 Built 2026-12-01 14:55 UTC · **+0** added · **~5** modified · **−8** removed

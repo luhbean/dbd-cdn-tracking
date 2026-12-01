@@ -2,17 +2,16 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.0_4033890live` · built 2026-12-01 14:21 UTC
+**Latest version:** `10.3.0_4034549live` · built 2026-12-01 15:30 UTC
 
-[What changed](versions/10.3.0_4033890live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.0_4034549live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **3** modified · **0** removed, compared with `10.3.0_4031147live`.
+**0** added · **2** modified · **0** removed, compared with `10.3.0_4033890live`.
 
-- ~ [`catalog.json`](versions/10.3.0_4033890live/diffs/catalog.json.diff)
-- ~ [`collections.json`](versions/10.3.0_4033890live/diffs/collections.json.diff)
-- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.0_4033890live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`catalog.json`](versions/10.3.0_4034549live/diffs/catalog.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.0_4034549live/diffs/dynamicContent/DynamicContent.json.diff)
 
 ## Coming up
 
@@ -44,7 +43,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-658 versions tracked so far.
+659 versions tracked so far.
 
 ---
 

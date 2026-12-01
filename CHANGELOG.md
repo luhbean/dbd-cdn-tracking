@@ -24,6 +24,25 @@ Built 2026-11-30 17:06 UTC · **+0** added · **~2** modified · **−0** remove
 - ~ [`catalog.json`](versions/10.3.0_4031147live/diffs/catalog.json.diff)
 - ~ [`dynamicContent/DynamicContent.json`](versions/10.3.0_4031147live/diffs/dynamicContent/DynamicContent.json.diff)
 
+## [10.3.1_4031074live](versions/10.3.1_4031074live/CHANGES.md)
+
+Built 2026-11-30 16:57 UTC · **+0** added · **~6** modified · **−8** removed
+
+- ~ [`catalog.json`](versions/10.3.1_4031074live/diffs/catalog.json.diff)
+- ~ [`contentSchedule.json`](versions/10.3.1_4031074live/diffs/contentSchedule.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4031074live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`gameplayTunables.json`](versions/10.3.1_4031074live/diffs/gameplayTunables.json.diff)
+- ~ [`itemsKillswitch.json`](versions/10.3.1_4031074live/diffs/itemsKillswitch.json.diff)
+- ~ [`recommendations.json`](versions/10.3.1_4031074live/diffs/recommendations.json.diff)
+- − `images/T_UI_ChapterBundle_Terrifier.png`
+- − `images/T_UI_CollectionBanner_Scooby_Doo.png`
+- − `images/T_UI_CollectionBanner_Terrifier.png`
+- − `images/T_UI_SpecialPack_NewPlayer_Killer.png`
+- − `images/T_UI_SpecialPack_NewPlayer_Survivor.png`
+- − `images/T_UI_SpecialPack_Scooby_Doo.png`
+- − `images/T_UI_SpecialPack_Terrifier.png`
+- − `images/T_UI_icon_Event_Map.png`
+
 ## [10.3.0_4027989live](versions/10.3.0_4027989live/CHANGES.md)
 
 Built 2026-11-27 16:45 UTC · **+0** added · **~2** modified · **−0** removed

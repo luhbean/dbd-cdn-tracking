@@ -2,6 +2,14 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.1_4040955live](versions/10.3.1_4040955live/CHANGES.md)
+
+Built 2026-12-02 20:26 UTC · **+0** added · **~3** modified · **−0** removed
+
+- ~ [`challengeLocs/challengeText_fr.json`](versions/10.3.1_4040955live/diffs/challengeLocs/challengeText_fr.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4040955live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`itemsKillswitch.json`](versions/10.3.1_4040955live/diffs/itemsKillswitch.json.diff)
+
 ## [10.3.1_4039213live](versions/10.3.1_4039213live/CHANGES.md)
 
 Built 2026-12-02 16:22 UTC · **+0** added · **~18** modified · **−8** removed

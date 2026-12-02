@@ -2,35 +2,17 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.1_4039213live` · built 2026-12-02 16:22 UTC
+**Latest version:** `10.3.1_4040955live` · built 2026-12-02 20:26 UTC
 
-[What changed](versions/10.3.1_4039213live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.1_4040955live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **18** modified · **8** removed, compared with `10.3.0_4035631live`.
+**0** added · **3** modified · **0** removed, compared with `10.3.1_4039213live`.
 
-- ~ [`catalog.json`](versions/10.3.1_4039213live/diffs/catalog.json.diff)
-- ~ [`challengeLocs/challengeText_de.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_de.json.diff)
-- ~ [`challengeLocs/challengeText_en.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_en.json.diff)
-- ~ [`challengeLocs/challengeText_es-MX.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_es-MX.json.diff)
-- ~ [`challengeLocs/challengeText_es.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_es.json.diff)
-- ~ [`challengeLocs/challengeText_it.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_it.json.diff)
-- ~ [`challengeLocs/challengeText_ja.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ja.json.diff)
-- ~ [`challengeLocs/challengeText_ko.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ko.json.diff)
-- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_pl.json.diff)
-- ~ [`challengeLocs/challengeText_pt-BR.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_pt-BR.json.diff)
-- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ru.json.diff)
-- ~ [`challengeLocs/challengeText_th.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_th.json.diff)
-- ~ [`challengeLocs/challengeText_zh-Hans.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_zh-Hans.json.diff)
-- ~ [`challengeLocs/challengeText_zh-Hant.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_zh-Hant.json.diff)
-- ~ [`contentSchedule.json`](versions/10.3.1_4039213live/diffs/contentSchedule.json.diff)
-- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4039213live/diffs/dynamicContent/DynamicContent.json.diff)
-- ~ [`gameplayTunables.json`](versions/10.3.1_4039213live/diffs/gameplayTunables.json.diff)
-- ~ [`recommendations.json`](versions/10.3.1_4039213live/diffs/recommendations.json.diff)
-- − `images/T_UI_ChapterBundle_Terrifier.png`
-- − `images/T_UI_CollectionBanner_Scooby_Doo.png`
-- … and 6 more in [CHANGES.md](versions/10.3.1_4039213live/CHANGES.md)
+- ~ [`challengeLocs/challengeText_fr.json`](versions/10.3.1_4040955live/diffs/challengeLocs/challengeText_fr.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4040955live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`itemsKillswitch.json`](versions/10.3.1_4040955live/diffs/itemsKillswitch.json.diff)
 
 ## Browse
 
@@ -52,7 +34,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-669 versions tracked so far.
+670 versions tracked so far.
 
 ---
 

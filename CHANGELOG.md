@@ -2,6 +2,32 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.1_4039213live](versions/10.3.1_4039213live/CHANGES.md)
+
+Built 2026-12-02 16:22 UTC · **+0** added · **~18** modified · **−8** removed
+
+- ~ [`catalog.json`](versions/10.3.1_4039213live/diffs/catalog.json.diff)
+- ~ [`challengeLocs/challengeText_de.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_de.json.diff)
+- ~ [`challengeLocs/challengeText_en.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_en.json.diff)
+- ~ [`challengeLocs/challengeText_es-MX.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_es-MX.json.diff)
+- ~ [`challengeLocs/challengeText_es.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_es.json.diff)
+- ~ [`challengeLocs/challengeText_it.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_it.json.diff)
+- ~ [`challengeLocs/challengeText_ja.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ja.json.diff)
+- ~ [`challengeLocs/challengeText_ko.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ko.json.diff)
+- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_pl.json.diff)
+- ~ [`challengeLocs/challengeText_pt-BR.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_pt-BR.json.diff)
+- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_ru.json.diff)
+- ~ [`challengeLocs/challengeText_th.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_th.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hans.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_zh-Hans.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hant.json`](versions/10.3.1_4039213live/diffs/challengeLocs/challengeText_zh-Hant.json.diff)
+- ~ [`contentSchedule.json`](versions/10.3.1_4039213live/diffs/contentSchedule.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4039213live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`gameplayTunables.json`](versions/10.3.1_4039213live/diffs/gameplayTunables.json.diff)
+- ~ [`recommendations.json`](versions/10.3.1_4039213live/diffs/recommendations.json.diff)
+- − `images/T_UI_ChapterBundle_Terrifier.png`
+- − `images/T_UI_CollectionBanner_Scooby_Doo.png`
+- … and 6 more in [CHANGES.md](versions/10.3.1_4039213live/CHANGES.md)
+
 ## [10.3.0_4035631live](versions/10.3.0_4035631live/CHANGES.md)
 
 Built 2026-12-01 17:05 UTC · **+8** added · **~5** modified · **−0** removed

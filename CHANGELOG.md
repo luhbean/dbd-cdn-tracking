@@ -2,6 +2,13 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.1_4045566live](versions/10.3.1_4045566live/CHANGES.md)
+
+Built 2026-12-03 19:12 UTC · **+0** added · **~2** modified · **−0** removed
+
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4045566live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`itemsKillswitch.json`](versions/10.3.1_4045566live/diffs/itemsKillswitch.json.diff)
+
 ## [10.3.1_4044214live](versions/10.3.1_4044214live/CHANGES.md)
 
 Built 2026-12-03 14:03 UTC · **+0** added · **~6** modified · **−8** removed

@@ -1,0 +1,97 @@
+--- a/catalog.json
++++ b/catalog.json
+@@ -92714,6 +92714,10 @@
+       {
+         "currencyId": "Cells",
+         "price": 400
++      },
++      {
++        "currencyId": "Shards",
++        "price": 7200
+       }
+     ],
+     "eventCostList": [
+@@ -286978,35 +286982,25 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "WinterEventCurrency",
+-        "price": 100
++        "currencyId": "Cells",
++        "price": 50
+       }
+     ],
+     "eventCostList": [],
+     "id": "WAF_004",
+     "metaData": {
+-      "availablePeriods": [
+-        {
+-          "endDate": "2027-01-05T16:00:00",
+-          "endDateInMs": 1799164800000,
+-          "startDate": "2026-12-08T16:00:00",
+-          "startDateInMs": 1796745600000
+-        }
+-      ],
+       "base_itemId": "WAF_004",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2026",
+-      "limitedTimeEndDate": "2027-01-05T16:00:00",
+-      "limitedTimeEndDateInMs": 1799164800000,
++      "eventID": "Winter2025",
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-08T16:00:00",
+-      "releaseDateInMs": 1796745600000,
++      "releaseDate": "2026-12-01T16:00:00",
++      "releaseDateInMs": 1796140800000,
+       "type": "Charm"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": true,
++    "purchasable": false,
+     "unique": true
+   },
+   {
+@@ -287633,8 +287627,8 @@
+     "consumable": false,
+     "defaultCost": [
+       {
+-        "currencyId": "WinterEventCurrency",
+-        "price": 100
++        "currencyId": "Cells",
++        "price": 150
+       }
+     ],
+     "eventCostList": [],
+@@ -287644,24 +287638,24 @@
+         {
+           "endDate": "2027-01-05T16:00:00",
+           "endDateInMs": 1799164800000,
+-          "startDate": "2026-12-08T16:00:00",
+-          "startDateInMs": 1796745600000
++          "startDate": "2026-12-01T16:00:00",
++          "startDateInMs": 1796140800000
+         }
+       ],
+       "base_itemId": "WAF_BNR_08",
+       "character": "any",
+       "entitledByDefault": false,
+-      "eventID": "Winter2026",
++      "eventID": "Winter2025",
+       "limitedTimeEndDate": "2027-01-05T16:00:00",
+       "limitedTimeEndDateInMs": 1799164800000,
+       "rarity": "VeryRare",
+-      "releaseDate": "2026-12-08T16:00:00",
+-      "releaseDateInMs": 1796745600000,
++      "releaseDate": "2026-12-01T16:00:00",
++      "releaseDateInMs": 1796140800000,
+       "type": "Banner"
+     },
+     "nonSecure": false,
+     "premium": false,
+-    "purchasable": true,
++    "purchasable": false,
+     "unique": true
+   },
+   {

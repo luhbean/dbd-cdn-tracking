@@ -2,16 +2,28 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.1_4045566live` · built 2026-12-03 19:12 UTC
+**Latest version:** `10.3.0_4045614live` · built 2026-12-03 19:12 UTC
 
-[What changed](versions/10.3.1_4045566live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.0_4045614live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **2** modified · **0** removed, compared with `10.3.1_4044214live`.
+**8** added · **6** modified · **0** removed, compared with `10.3.1_4045566live`.
 
-- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4045566live/diffs/dynamicContent/DynamicContent.json.diff)
-- ~ [`itemsKillswitch.json`](versions/10.3.1_4045566live/diffs/itemsKillswitch.json.diff)
+- ~ [`catalog.json`](versions/10.3.0_4045614live/diffs/catalog.json.diff)
+- ~ [`contentSchedule.json`](versions/10.3.0_4045614live/diffs/contentSchedule.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.0_4045614live/diffs/dynamicContent/DynamicContent.json.diff)
+- ~ [`gameplayTunables.json`](versions/10.3.0_4045614live/diffs/gameplayTunables.json.diff)
+- ~ [`itemsKillswitch.json`](versions/10.3.0_4045614live/diffs/itemsKillswitch.json.diff)
+- ~ [`recommendations.json`](versions/10.3.0_4045614live/diffs/recommendations.json.diff)
+- \+ [`images/T_UI_ChapterBundle_Terrifier.png`](versions/10.3.0_4045614live/images/T_UI_ChapterBundle_Terrifier.png)
+- \+ [`images/T_UI_CollectionBanner_Scooby_Doo.png`](versions/10.3.0_4045614live/images/T_UI_CollectionBanner_Scooby_Doo.png)
+- \+ [`images/T_UI_CollectionBanner_Terrifier.png`](versions/10.3.0_4045614live/images/T_UI_CollectionBanner_Terrifier.png)
+- \+ [`images/T_UI_SpecialPack_NewPlayer_Killer.png`](versions/10.3.0_4045614live/images/T_UI_SpecialPack_NewPlayer_Killer.png)
+- \+ [`images/T_UI_SpecialPack_NewPlayer_Survivor.png`](versions/10.3.0_4045614live/images/T_UI_SpecialPack_NewPlayer_Survivor.png)
+- \+ [`images/T_UI_SpecialPack_Scooby_Doo.png`](versions/10.3.0_4045614live/images/T_UI_SpecialPack_Scooby_Doo.png)
+- \+ [`images/T_UI_SpecialPack_Terrifier.png`](versions/10.3.0_4045614live/images/T_UI_SpecialPack_Terrifier.png)
+- \+ [`images/T_UI_icon_Event_Map.png`](versions/10.3.0_4045614live/images/T_UI_icon_Event_Map.png)
 
 ## Browse
 
@@ -33,7 +45,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-673 versions tracked so far.
+674 versions tracked so far.
 
 ---
 

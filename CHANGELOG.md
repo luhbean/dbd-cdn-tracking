@@ -2,6 +2,26 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.1_4049654live](versions/10.3.1_4049654live/CHANGES.md)
+
+Built 2026-12-04 15:16 UTC · **+0** added · **~15** modified · **−0** removed
+
+- ~ [`challengeLocs/challengeText_de.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_de.json.diff)
+- ~ [`challengeLocs/challengeText_en.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_en.json.diff)
+- ~ [`challengeLocs/challengeText_es-MX.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_es-MX.json.diff)
+- ~ [`challengeLocs/challengeText_es.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_es.json.diff)
+- ~ [`challengeLocs/challengeText_fr.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_fr.json.diff)
+- ~ [`challengeLocs/challengeText_it.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_it.json.diff)
+- ~ [`challengeLocs/challengeText_ja.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_ja.json.diff)
+- ~ [`challengeLocs/challengeText_ko.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_ko.json.diff)
+- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_pl.json.diff)
+- ~ [`challengeLocs/challengeText_pt-BR.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_pt-BR.json.diff)
+- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_ru.json.diff)
+- ~ [`challengeLocs/challengeText_th.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_th.json.diff)
+- ~ [`challengeLocs/challengeText_tr.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_tr.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hant.json`](versions/10.3.1_4049654live/diffs/challengeLocs/challengeText_zh-Hant.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4049654live/diffs/dynamicContent/DynamicContent.json.diff)
+
 ## [10.3.1_4046154live](versions/10.3.1_4046154live/CHANGES.md)
 
 Built 2026-12-03 20:30 UTC · **+0** added · **~6** modified · **−8** removed

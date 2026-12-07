@@ -2,13 +2,16 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.1_4051192live` · built 2026-12-04 20:26 UTC
+**Latest version:** `10.3.1_4057137live` · built 2026-12-07 19:49 UTC
 
-[What changed](versions/10.3.1_4051192live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.1_4057137live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **0** modified · **0** removed, compared with `10.3.1_4049654live`.
+**0** added · **2** modified · **0** removed, compared with `10.3.1_4051192live`.
+
+- ~ [`catalog.json`](versions/10.3.1_4057137live/diffs/catalog.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.1_4057137live/diffs/dynamicContent/DynamicContent.json.diff)
 
 ## Coming up
 
@@ -36,7 +39,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-677 versions tracked so far.
+678 versions tracked so far.
 
 ---
 

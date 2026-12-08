@@ -2,13 +2,19 @@
 
 An automatically updated archive of Dead by Daylight's **live** CDN content. Every content version is decrypted, saved and compared with the one before it, usually within minutes of release.
 
-**Latest version:** `10.3.2_4061468live` · built 2026-12-08 18:10 UTC
+**Latest version:** `10.3.2_4062610live` · built 2026-12-08 21:09 UTC
 
-[What changed](versions/10.3.2_4061468live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
+[What changed](versions/10.3.2_4062610live/CHANGES.md) · [Browse all files](latest/) · [Full changelog](CHANGELOG.md)
 
 ## Latest changes
 
-**0** added · **0** modified · **0** removed, compared with `10.3.2_4060827live`.
+**0** added · **5** modified · **0** removed, compared with `10.3.2_4061468live`.
+
+- ~ [`catalog.json`](versions/10.3.2_4062610live/diffs/catalog.json.diff)
+- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_pl.json.diff)
+- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_ru.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hans.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_zh-Hans.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.2_4062610live/diffs/dynamicContent/DynamicContent.json.diff)
 
 ## Browse
 
@@ -30,7 +36,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-684 versions tracked so far.
+685 versions tracked so far.
 
 ---
 

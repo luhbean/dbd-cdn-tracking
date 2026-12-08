@@ -2,6 +2,16 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.2_4062610live](versions/10.3.2_4062610live/CHANGES.md)
+
+Built 2026-12-08 21:09 UTC · **+0** added · **~5** modified · **−0** removed
+
+- ~ [`catalog.json`](versions/10.3.2_4062610live/diffs/catalog.json.diff)
+- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_pl.json.diff)
+- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_ru.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hans.json`](versions/10.3.2_4062610live/diffs/challengeLocs/challengeText_zh-Hans.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.2_4062610live/diffs/dynamicContent/DynamicContent.json.diff)
+
 ## [10.3.2_4061468live](versions/10.3.2_4061468live/CHANGES.md)
 
 Built 2026-12-08 18:10 UTC · no content changes

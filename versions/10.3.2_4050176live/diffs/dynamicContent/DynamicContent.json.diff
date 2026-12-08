@@ -1,0 +1,1909 @@
+--- a/dynamicContent/DynamicContent.json
++++ b/dynamicContent/DynamicContent.json
+@@ -2,7 +2,7 @@
+   "entries": [
+     {
+       "contentVersion": "2fb6fb0393c84c836203afd6f6788486aec41f67",
+-      "downloadStrategy": "preferRemote",
++      "downloadStrategy": "preferPackaged",
+       "enableChecksum": false,
+       "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/CollectionBanners/Vanilla/T_UI_CollectionBanner_StrangerThings_Vecna.T_UI_CollectionBanner_StrangerThings_Vecna",
+       "schema": "s3verbin://",
+@@ -10,11 +10,27 @@
+     },
+     {
+       "contentVersion": "c5133d5babbfee41cabd6215fc138c3109d8798f",
+-      "downloadStrategy": "preferRemote",
++      "downloadStrategy": "preferPackaged",
+       "enableChecksum": false,
+       "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Vanilla/T_UI_SpecialPack_StrangerThings_Vecna.T_UI_SpecialPack_StrangerThings_Vecna",
+       "schema": "s3verbin://",
+       "uri": "images/T_UI_SpecialPack_StrangerThings_Vecna.png"
++    },
++    {
++      "contentVersion": "cc0f980f488f08683b57fecf9ab391c3341c6f3d",
++      "downloadStrategy": "preferPackaged",
++      "enableChecksum": false,
++      "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/CollectionBanners/Waffle/T_UI_CollectionBanner_DarkestDungeon.T_UI_CollectionBanner_DarkestDungeon",
++      "schema": "s3verbin://",
++      "uri": "images/T_UI_CollectionBanner_DarkestDungeon.png"
++    },
++    {
++      "contentVersion": "3023efa797f6bb2f064611345812116657430a10",
++      "downloadStrategy": "preferPackaged",
++      "enableChecksum": false,
++      "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Waffle/T_UI_SpecialPack_DarkestDungeon.T_UI_SpecialPack_DarkestDungeon",
++      "schema": "s3verbin://",
++      "uri": "images/T_UI_SpecialPack_DarkestDungeon.png"
+     },
+     {
+       "contentVersion": "f7c93776f522193fdbac58c1416ed2bb8ee190ec",
+@@ -42,7 +58,7 @@
+     },
+     {
+       "contentVersion": "2fb6fb0393c84c836203afd6f6788486aec41f67",
+-      "downloadStrategy": "preferRemote",
++      "downloadStrategy": "preferPackaged",
+       "enableChecksum": false,
+       "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/CollectionBanners/Vanilla/T_UI_CollectionBanner_StrangerThings_Vecna.T_UI_CollectionBanner_StrangerThings_Vecna",
+       "schema": "s3verbin://",
+@@ -50,14 +66,30 @@
+     },
+     {
+       "contentVersion": "c5133d5babbfee41cabd6215fc138c3109d8798f",
+-      "downloadStrategy": "preferRemote",
++      "downloadStrategy": "preferPackaged",
+       "enableChecksum": false,
+       "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Vanilla/T_UI_SpecialPack_StrangerThings_Vecna.T_UI_SpecialPack_StrangerThings_Vecna",
+       "schema": "s3verbin://",
+       "uri": "images/T_UI_SpecialPack_StrangerThings_Vecna.png"
++    },
++    {
++      "contentVersion": "cc0f980f488f08683b57fecf9ab391c3341c6f3d",
++      "downloadStrategy": "preferPackaged",
++      "enableChecksum": false,
++      "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/CollectionBanners/Waffle/T_UI_CollectionBanner_DarkestDungeon.T_UI_CollectionBanner_DarkestDungeon",
++      "schema": "s3verbin://",
++      "uri": "images/T_UI_CollectionBanner_DarkestDungeon.png"
+     },
+     {
+-      "contentVersion": "e03bb36bfe3a47a5c814ca4ac73b8edf89676aeb",
++      "contentVersion": "3023efa797f6bb2f064611345812116657430a10",
++      "downloadStrategy": "preferPackaged",
++      "enableChecksum": false,
++      "packagedPath": "/Game/UI/UMGAssets/Icons/Banners/BundleBanners/SpecialPack/Waffle/T_UI_SpecialPack_DarkestDungeon.T_UI_SpecialPack_DarkestDungeon",
++      "schema": "s3verbin://",
++      "uri": "images/T_UI_SpecialPack_DarkestDungeon.png"
++    },
++    {
++      "contentVersion": "c275026643ce54a584abd0ec037e2a436a517521",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -65,7 +97,7 @@
+       "uri": "catalog.json"
+     },
+     {
+-      "contentVersion": "5cd1b001b86686e09f3a17e92a73f32d943ef4d1",
++      "contentVersion": "1ab70d65c91af6ddf8967ef48d6a9e5792fb69f2",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -73,7 +105,7 @@
+       "uri": "bonusPointEventsContent.json"
+     },
+     {
+-      "contentVersion": "74f48b08a8ce5d77afc6d69262f66acfb1a38eb8",
++      "contentVersion": "a55b391eed67dbfb724b0b1f332b30cfbf5b863c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -81,7 +113,7 @@
+       "uri": "freetoplay/NA/event.json"
+     },
+     {
+-      "contentVersion": "74f48b08a8ce5d77afc6d69262f66acfb1a38eb8",
++      "contentVersion": "a55b391eed67dbfb724b0b1f332b30cfbf5b863c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -89,7 +121,7 @@
+       "uri": "freetoplay/EU/event.json"
+     },
+     {
+-      "contentVersion": "786dbabc120fa1da0c62e201a5a10d00c7b2546d",
++      "contentVersion": "91e8a39c89cfca3ebaebbcc91c5f415f95f773a2",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -97,7 +129,7 @@
+       "uri": "archiveQuests/Anniversary2022.json"
+     },
+     {
+-      "contentVersion": "9d12a6dde3fa6448c59a83aca428d96a28918abb",
++      "contentVersion": "72144ef07a2d333f5ae8986d3a689261f81a0439",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -105,7 +137,7 @@
+       "uri": "archiveQuests/Anniversary2023.json"
+     },
+     {
+-      "contentVersion": "1197d60d2ae4f838eace3c00dbd58c4b4dbbcf49",
++      "contentVersion": "39cfc473642b984675d7ac3fd8d774b30beb1efa",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -113,7 +145,7 @@
+       "uri": "archiveQuests/Anniversary2024.json"
+     },
+     {
+-      "contentVersion": "c0393b80b28dd23863c17a91ef3e12b3e038116b",
++      "contentVersion": "f2928fd77cfd437fd7054bea831bec1b0b772f19",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -121,7 +153,7 @@
+       "uri": "archiveQuests/CalamariV1.json"
+     },
+     {
+-      "contentVersion": "7a1d75b2463d14fc1658131ecf055bc092361e35",
++      "contentVersion": "9a55f70dbb4b5bfc13e2dd84bc89416df16a10ff",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -129,7 +161,7 @@
+       "uri": "archiveQuests/CalamariV2.json"
+     },
+     {
+-      "contentVersion": "8a0b562b1a1ba70e3755ed2b9f423bad7c3900d8",
++      "contentVersion": "b753a1e45fa74614af9e1fc9106471425b6676ec",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -137,7 +169,7 @@
+       "uri": "archiveQuests/CalamariV3.json"
+     },
+     {
+-      "contentVersion": "22352a5016d9229fdb7cb53dd8224c2d2c411b73",
++      "contentVersion": "f51bd7d0bc0c90385fd9012ffa76f63628540128",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -145,7 +177,7 @@
+       "uri": "archiveQuests/ChocolateBoxGelato.json"
+     },
+     {
+-      "contentVersion": "cbddce4a89f766b7a5a1d37bf82d2be3d6cfe904",
++      "contentVersion": "6af255ea29922f28302363f7c040c866288dc764",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -153,7 +185,7 @@
+       "uri": "archiveQuests/ChocolateBoxV1.json"
+     },
+     {
+-      "contentVersion": "51f2a42cfc9a123a82487740d0f26ec8ed29fec5",
++      "contentVersion": "5bfa5a946a3e16388c136c99b2546085438e8c1f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -161,7 +193,7 @@
+       "uri": "archiveQuests/DreadByDaylightZodiac.json"
+     },
+     {
+-      "contentVersion": "4f30a00d79fe07a6f09eb0745c933671b7f9a53c",
++      "contentVersion": "a63f57d46c0045888231841486e7dba5868e8ead",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -169,7 +201,7 @@
+       "uri": "archiveQuests/FireflyV1.json"
+     },
+     {
+-      "contentVersion": "c8625066a1e40b3bf24c8739aed367ea060c0385",
++      "contentVersion": "778ae48d0996f64499237018b6b63b6741866fe0",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -177,7 +209,7 @@
+       "uri": "archiveQuests/Halloween2021.json"
+     },
+     {
+-      "contentVersion": "38b10ff04c85b30871b4aada7f03604cae524037",
++      "contentVersion": "4b596330d90f059f613823c7e09615f69f10381d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -185,7 +217,7 @@
+       "uri": "archiveQuests/Halloween2022.json"
+     },
+     {
+-      "contentVersion": "219c577798b170fde3a06a3fea47bbeca1ce3ecb",
++      "contentVersion": "5145f4b105d9ae1da7d7d668ad3e80fe3117960d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -193,7 +225,7 @@
+       "uri": "archiveQuests/Halloween2023.json"
+     },
+     {
+-      "contentVersion": "c0b65089fd19f5a9fe19836de6caea2e17ff001e",
++      "contentVersion": "9b6ed9eed7aa000985f2f029bf5fcfdb952aa3cb",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -201,7 +233,7 @@
+       "uri": "archiveQuests/Halloween2024.json"
+     },
+     {
+-      "contentVersion": "28bdebcd521a6bff4c104fd53da3c9e838cc4f8a",
++      "contentVersion": "4012f28806fe8937411841e121afc5b9888112a4",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -209,7 +241,7 @@
+       "uri": "archiveQuests/Spring2024.json"
+     },
+     {
+-      "contentVersion": "73d1d7713c081e6581f0d56c47f1d001965f0140",
++      "contentVersion": "acb9a8669f3c8dd821f3089e8b0785b7a78de37e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -217,7 +249,7 @@
+       "uri": "archiveQuests/Spring2025.json"
+     },
+     {
+-      "contentVersion": "ebd7e49d24d5c8e990da42d403b6d8bcabaf7c9e",
++      "contentVersion": "dbb542450a875b7936df1ba4da3e74674f1cb248",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -225,7 +257,7 @@
+       "uri": "archiveQuests/Summer2023.json"
+     },
+     {
+-      "contentVersion": "745e690ab22582de856a5d2c7979427b25d50f77",
++      "contentVersion": "67fb02b8ec3101214dff0aa0ff0b50007af22ae6",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -233,7 +265,7 @@
+       "uri": "archiveQuests/Tome01.json"
+     },
+     {
+-      "contentVersion": "4f3bec7c7d46bb1c0d4ac3ede466f720ae8a4188",
++      "contentVersion": "169f5ca9c01508911768ea7d4c7bab5a06d4c9bc",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -241,7 +273,7 @@
+       "uri": "archiveQuests/Tome02.json"
+     },
+     {
+-      "contentVersion": "df45a4b3755032f3d3897c780b674c1e9d3e6a74",
++      "contentVersion": "9506e5910fbd860c32c321edbb1271ffde79d72b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -249,7 +281,7 @@
+       "uri": "archiveQuests/Tome03.json"
+     },
+     {
+-      "contentVersion": "9cd5466e583b3403b7f031da9c8e6f7bdcd206e4",
++      "contentVersion": "76ca738eebcef4bd83c6cd1d97fbe64d8601f5ae",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -257,7 +289,7 @@
+       "uri": "archiveQuests/Tome04.json"
+     },
+     {
+-      "contentVersion": "83294a0fbc5af142bb74dfb1c324b1eea10b1204",
++      "contentVersion": "a9f733b03a81252c7732d26dd467cb3719b3d02b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -265,7 +297,7 @@
+       "uri": "archiveQuests/Tome05.json"
+     },
+     {
+-      "contentVersion": "7fbe13bf93d1ffe38b28b2a6d6f5f0bdde761b31",
++      "contentVersion": "e71273891efc79f70cce56704f50b3fa8ffd4a70",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -273,7 +305,7 @@
+       "uri": "archiveQuests/Tome06.json"
+     },
+     {
+-      "contentVersion": "67e22ab2a85a1dd2a96669c3ad7d77ce2fa22a8f",
++      "contentVersion": "d8ffa6c79adec57bec2e15fae1dde27c66ea7d67",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -281,7 +313,7 @@
+       "uri": "archiveQuests/Tome07.json"
+     },
+     {
+-      "contentVersion": "ae41dd753671e30ff3731f1e952912da85c242b3",
++      "contentVersion": "81f2ccb6835b728124cef5a74c6fdf10b24529f7",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -289,7 +321,7 @@
+       "uri": "archiveQuests/Tome08.json"
+     },
+     {
+-      "contentVersion": "7befd02033799c959691721ea5f2a72002b4a5c1",
++      "contentVersion": "49ab5ad39327a1274af81deb7f788df2e61a9aa9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -297,7 +329,7 @@
+       "uri": "archiveQuests/Tome09.json"
+     },
+     {
+-      "contentVersion": "1bfa6e91b8f54629d9d9e982454836fa2067d393",
++      "contentVersion": "47fdd91d27ef3ceb02c85b7ce83d654281dde7f8",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -305,7 +337,7 @@
+       "uri": "archiveQuests/Tome10.json"
+     },
+     {
+-      "contentVersion": "75954a23a6f1ce1d201843cf6a809081d7fdb5b9",
++      "contentVersion": "d9c4632308a64319bdf7a92a75709244b306d03a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -313,7 +345,7 @@
+       "uri": "archiveQuests/Tome11.json"
+     },
+     {
+-      "contentVersion": "0b7f4016dca945373be732c6dccd18911a0e5a34",
++      "contentVersion": "fc701afcfbed8651dc6dbe53f1be64299e2bc444",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -321,7 +353,7 @@
+       "uri": "archiveQuests/Tome12.json"
+     },
+     {
+-      "contentVersion": "94ddf96c6672686188dd2e848f6585496caacbc2",
++      "contentVersion": "974a92bce08250c79e1c733c58878e13e3387220",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -329,7 +361,7 @@
+       "uri": "archiveQuests/Tome13.json"
+     },
+     {
+-      "contentVersion": "968c92113e60775b77e4fecc5a49d24e9167b529",
++      "contentVersion": "c5b949dfd49e1c7abef95d9f3a21a3074dc87794",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -337,7 +369,7 @@
+       "uri": "archiveQuests/Tome14.json"
+     },
+     {
+-      "contentVersion": "c3779ef1bb3c5430b9c5d104ead5df171a3dfdbf",
++      "contentVersion": "1dae9d4eec93ca402849e15ae06f558e62c30323",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -345,7 +377,7 @@
+       "uri": "archiveQuests/Tome15.json"
+     },
+     {
+-      "contentVersion": "45319c3b0a0c770c85b3aa0b97b6794b4d049331",
++      "contentVersion": "0601d160f561dcda872f5d27b952297a153dcdc4",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -353,7 +385,7 @@
+       "uri": "archiveQuests/Tome16.json"
+     },
+     {
+-      "contentVersion": "2d784d6a53b95334e513a7e23b1030925819e0aa",
++      "contentVersion": "81a3dc7e5d9cd56829cfca2ac6f88a93d6776831",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -361,7 +393,7 @@
+       "uri": "archiveQuests/Tome17.json"
+     },
+     {
+-      "contentVersion": "d81c278deac1890379a3ad169ac9f1e5688042ab",
++      "contentVersion": "2ff298e07bad791cb627c15d303888ea44b2b34b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -369,7 +401,7 @@
+       "uri": "archiveQuests/Tome18.json"
+     },
+     {
+-      "contentVersion": "645bcd461f66c50dbb26dec56186bd9adb57f34c",
++      "contentVersion": "5914a259987f5350d223f60ac4c25c95c7b18f9c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -377,7 +409,7 @@
+       "uri": "archiveQuests/Tome19.json"
+     },
+     {
+-      "contentVersion": "61f37596fab8f1cb5a70a7e128a883b862c1dbf2",
++      "contentVersion": "c7316b5772a5a91ede9d09ac3ed2ae828a994b73",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -385,7 +417,7 @@
+       "uri": "archiveQuests/Tome20.json"
+     },
+     {
+-      "contentVersion": "0b8e6b42f7f4c064903dfb7f2737f34491642da0",
++      "contentVersion": "201ba8e12f8ce90a30cae7cf9a357748e8cf97c8",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -393,7 +425,7 @@
+       "uri": "archiveQuests/Tome21.json"
+     },
+     {
+-      "contentVersion": "00bb7f5b12603549fbedceaa51c34b72e357762e",
++      "contentVersion": "c636d7000b781e6cb8167365ad9b579b47564e52",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -401,7 +433,7 @@
+       "uri": "archiveQuests/Tome22.json"
+     },
+     {
+-      "contentVersion": "1059e9b48f76f5da9ecbfc73f2e6d7736e24dba1",
++      "contentVersion": "553a10e07310604fc682ef9dbc59370f22a5ca4e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -409,7 +441,7 @@
+       "uri": "archiveQuests/Winter2022.json"
+     },
+     {
+-      "contentVersion": "5fee86933e1263bd0c003b7eb184ef631b02d11f",
++      "contentVersion": "bd4a8018964c09374d82f44ad57836a22cba3b2b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -417,7 +449,7 @@
+       "uri": "archiveQuests/Winter2023.json"
+     },
+     {
+-      "contentVersion": "5a8f17c56ebbfe22d2678c34f7a5d74d395e28a7",
++      "contentVersion": "92c9fef25e392f02ecc8248287dcd255d4644ef5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -425,7 +457,7 @@
+       "uri": "archiveQuests/Winter2024.json"
+     },
+     {
+-      "contentVersion": "4b260ff5949706e1e0a231a42095ac0542739250",
++      "contentVersion": "a670edca366da2720a676c0b65a40442c897c70c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -433,7 +465,7 @@
+       "uri": "archiveRewardGrid/Tome01.json"
+     },
+     {
+-      "contentVersion": "21a771be09c5f837870f1434c6f08efe654124f9",
++      "contentVersion": "ad5d7b6ce1c643af083e0d19ffa6781c7be653c2",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -441,7 +473,7 @@
+       "uri": "archiveRewardGrid/Tome02.json"
+     },
+     {
+-      "contentVersion": "a96b249aaebc751eab3c87527cecefac9686ad9b",
++      "contentVersion": "8cff6c4705bc3f0f6191903d7080c008ce95ff16",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -449,7 +481,7 @@
+       "uri": "archiveRewardGrid/Tome03.json"
+     },
+     {
+-      "contentVersion": "6dcc82a12b3491e0350f0cd92c279e3f51f26417",
++      "contentVersion": "5b54d31ed6d0f5f81f4a3133cd9d728522d2ecf6",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -457,7 +489,7 @@
+       "uri": "archiveRewardGrid/Tome04.json"
+     },
+     {
+-      "contentVersion": "b114887210c98f6c693b1464394ef2d7b430695e",
++      "contentVersion": "f2b7fe59ea085d9f9a5412c7468f47981b9d5919",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -465,7 +497,7 @@
+       "uri": "archiveRewardGrid/Tome05.json"
+     },
+     {
+-      "contentVersion": "1987c566f8d046668db73323a06ec771d2aada1b",
++      "contentVersion": "c86d11d64a9b3d31737afe49a998ccd9729b1e86",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -473,7 +505,7 @@
+       "uri": "archiveRewardGrid/Tome06.json"
+     },
+     {
+-      "contentVersion": "42f0bf776b6796dabe5ae40ddbefefe37bb3a977",
++      "contentVersion": "4c9c18001f0662c79743057e0dba46b206214185",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -481,7 +513,7 @@
+       "uri": "archiveRewardGrid/Tome07.json"
+     },
+     {
+-      "contentVersion": "49d1c517dc4b14ee7244cfabeeb82e271d164e8f",
++      "contentVersion": "bc7180d95e81466cd808ebfe284738969d5f348b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -489,7 +521,7 @@
+       "uri": "archiveRewardGrid/Tome08.json"
+     },
+     {
+-      "contentVersion": "edd1adf89ffbbc65555da473ffa7ca2fdc62e4d5",
++      "contentVersion": "11bb2b1ec310f834023916d2a6e1f4e1a21ec524",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -497,7 +529,7 @@
+       "uri": "archiveRewardGrid/Tome09.json"
+     },
+     {
+-      "contentVersion": "0ad0fb502e3c592e25dfea017c225e885c176443",
++      "contentVersion": "757af0dde0d6e3fe862a57898766c91d76f47f82",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -505,7 +537,7 @@
+       "uri": "archiveRewardGrid/Tome10.json"
+     },
+     {
+-      "contentVersion": "d50de39da9b8c8137bf4e4fa03588ef5b7043007",
++      "contentVersion": "567aa0b71b843705a47094605d7f5be32aaa2a1c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -513,7 +545,7 @@
+       "uri": "archiveRewardGrid/Tome11.json"
+     },
+     {
+-      "contentVersion": "94e9cfae4b249eb59d7157ef9d34badec1088be0",
++      "contentVersion": "24f4918a4464be65801b272dd6f120ae823a5c17",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -521,7 +553,7 @@
+       "uri": "archiveRewardGrid/Tome12.json"
+     },
+     {
+-      "contentVersion": "171c721fc0ebfe911d2994f408043cdf25ee39e6",
++      "contentVersion": "1c76fb3808417628782e13b9e27d72ba4cac375b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -529,7 +561,7 @@
+       "uri": "archiveRewardGrid/Tome13.json"
+     },
+     {
+-      "contentVersion": "458e69fed4dac2926171654e9403d5627dfa47b3",
++      "contentVersion": "9fc916d6403cfcd2b790240a9a6430081e30f78e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -537,7 +569,7 @@
+       "uri": "archiveRewardGrid/Tome14.json"
+     },
+     {
+-      "contentVersion": "ae8bdb5b6cac783c68b2a5811444a5bdb0f35499",
++      "contentVersion": "fb6e05435f05107576589e40ee3c525a125e28f5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -545,7 +577,7 @@
+       "uri": "archiveRewardGrid/Tome15.json"
+     },
+     {
+-      "contentVersion": "0081a248a4837f0a63895a6a1ae0d99fc58f858a",
++      "contentVersion": "c24da375d13b51fabccc96d259410f064dcd6c8d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -553,7 +585,7 @@
+       "uri": "archiveRewardGrid/Tome16.json"
+     },
+     {
+-      "contentVersion": "d0814614bf600d91026d6d6ca8aa2721a214b703",
++      "contentVersion": "f3a062133e2ced4a5c85258f1a321efb4b36b4f9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -561,7 +593,7 @@
+       "uri": "archiveRewardGrid/Tome17.json"
+     },
+     {
+-      "contentVersion": "74afdf1177bf28a6f4c66683e64cf9979bd0adce",
++      "contentVersion": "efb7f292eb1c8a1964641bcbab52ad64212d705c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -569,7 +601,7 @@
+       "uri": "archiveRewardGrid/Tome18.json"
+     },
+     {
+-      "contentVersion": "fb3ce65b71ffb738b1d0d3e1a52902f312b02fef",
++      "contentVersion": "a293c1356bb918a778d4799085a39ec85905a39e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -577,7 +609,7 @@
+       "uri": "archiveRewardGrid/Tome19.json"
+     },
+     {
+-      "contentVersion": "19abab1835c47339e0ef9c3b2272a6cf2a132ee4",
++      "contentVersion": "605cdb13f34fb743477e74e0c3b26778906d101e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -585,7 +617,7 @@
+       "uri": "archiveRewardGrid/Tome20.json"
+     },
+     {
+-      "contentVersion": "46ce31dce2c5c5a2cde23b7acb5f9c7938d28c44",
++      "contentVersion": "c0d47669638adae195c6ad16c693c224495e2db9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -593,7 +625,7 @@
+       "uri": "archiveRewardGrid/Tome21.json"
+     },
+     {
+-      "contentVersion": "08207362f6ae61e6a83fd3591b1b4322492b886a",
++      "contentVersion": "5d8d076bc6b532c34d22d24c248d8a532dcf1b71",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -601,7 +633,7 @@
+       "uri": "archiveRewardGrid/Tome22.json"
+     },
+     {
+-      "contentVersion": "2e8f9748036fbd7a6452b35e2d0566bf9e64c238",
++      "contentVersion": "8e3b2d1580fb25e181bcb0484eaf16c9dcd16651",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -609,7 +641,7 @@
+       "uri": "archiveRewardData/content.json"
+     },
+     {
+-      "contentVersion": "aebffda3a9ca3ffc3f9f4096b9f38a33c56caedd",
++      "contentVersion": "759af3f5a96c8a9c941ef410b3a0f1972965d800",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -617,7 +649,7 @@
+       "uri": "archiveJournals/storyJournals.json"
+     },
+     {
+-      "contentVersion": "96a7f3305b27b1c3cc44b6f050b825059af67d95",
++      "contentVersion": "63dce813a54fbc13b3b214ecad05db9ff1de4557",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -625,7 +657,7 @@
+       "uri": "archiveJournals/archiveS3Journals.json"
+     },
+     {
+-      "contentVersion": "43f69769daa407aa78d3dd05f76083caf185d7b4",
++      "contentVersion": "36643de875a8ebe61fb5c4ec91ba91737465f847",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -633,7 +665,7 @@
+       "uri": "onboarding/onboarding.json"
+     },
+     {
+-      "contentVersion": "d38fe78cdd416c361cd2f3a047c111b5c3abab0d",
++      "contentVersion": "729f4bcf88b9ef6b1f1adba923165339d53717e9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -641,7 +673,7 @@
+       "uri": "experimentalFeatures/experimentalFeatures.json"
+     },
+     {
+-      "contentVersion": "137aa5a4e181764f1bcb422e777dc8759a985ead",
++      "contentVersion": "92aa32b5d3858571ab2cab063680062fecbb4116",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -649,7 +681,7 @@
+       "uri": "streamVideo/streamVideo.json"
+     },
+     {
+-      "contentVersion": "07c13e0929072f011384f5ab1a1b782209ea5e82",
++      "contentVersion": "413e0a0a55bccb9f569afc0f29602bad68fec86c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -657,7 +689,7 @@
+       "uri": "bloodwebGenerationRules.json"
+     },
+     {
+-      "contentVersion": "40cfe3eb88f38f6feec05ffe967adc3f8c897351",
++      "contentVersion": "a662f693a2bd294d1530e4bc55988a49ea1748bc",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -665,7 +697,7 @@
+       "uri": "challengeSets.json"
+     },
+     {
+-      "contentVersion": "34f084e78f2a61c144030f24abf283179b0d1d99",
++      "contentVersion": "a14cb554e4757ebc8e2a236415f59cc73d170f15",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -673,7 +705,7 @@
+       "uri": "challengeRewardTrackers.json"
+     },
+     {
+-      "contentVersion": "0459e582238cc3998a586cb9cb90deaae6b77d4e",
++      "contentVersion": "c9aad040f371eca586fe49c2c9768a800dd274bd",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -681,7 +713,7 @@
+       "uri": "recommendations.json"
+     },
+     {
+-      "contentVersion": "cb691648b0aedcd38b5be7e7c59a59ca0174bb7b",
++      "contentVersion": "7d218a8c76c39863672a765bde8ec722ff28b798",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -689,7 +721,7 @@
+       "uri": "prestige/prestige.json"
+     },
+     {
+-      "contentVersion": "8d475c64c8ed32438bb99fe18839b17e0fb70f4c",
++      "contentVersion": "28ab8cb079fee501b87b09acc347c17df3fbf9a3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -697,7 +729,7 @@
+       "uri": "dlcList.json"
+     },
+     {
+-      "contentVersion": "8c356462573ae0c1f4b6450657a5f4f11f2d1351",
++      "contentVersion": "59ad958f8d12b3a9948c5774ea583227d93fed4b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -705,7 +737,7 @@
+       "uri": "sharedConfigs.json"
+     },
+     {
+-      "contentVersion": "ba749d9b4b5c9b91a83db0e8aba40dafcd35abcb",
++      "contentVersion": "17fbb04ffdef05fffc4ccda52a2d12814c3e7d30",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -713,7 +745,7 @@
+       "uri": "consents/eula/v5/definition.json"
+     },
+     {
+-      "contentVersion": "8196b0019f8e162815b61cf029fdace64d97355d",
++      "contentVersion": "46756519515366ad8ae8af644f561d985bb9b474",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -721,7 +753,7 @@
+       "uri": "consents/eula/v5/de.json"
+     },
+     {
+-      "contentVersion": "009589901c5e2e8144d06704b117c816eadba77f",
++      "contentVersion": "89b75b10e16269416fedd91158f5210798b24173",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -729,7 +761,7 @@
+       "uri": "consents/eula/v5/en.json"
+     },
+     {
+-      "contentVersion": "82f35df65535993a525d85ccb710127da228fe33",
++      "contentVersion": "b9d3382acb83ee7b89a028d6c91a50afbe6f351f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -737,7 +769,7 @@
+       "uri": "consents/eula/v5/es.json"
+     },
+     {
+-      "contentVersion": "7c07e68487be68d74fb01d113636bc5966d457c8",
++      "contentVersion": "14e434a047d5bcd07cb681cd81baf54c6c146623",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -745,7 +777,7 @@
+       "uri": "consents/eula/v5/es-MX.json"
+     },
+     {
+-      "contentVersion": "9ac3bcd1642742da7bedc1ae37ac738458eaae2f",
++      "contentVersion": "d56407c8959e14321e2c37c739a523e629f4fb70",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -753,7 +785,7 @@
+       "uri": "consents/eula/v5/fr.json"
+     },
+     {
+-      "contentVersion": "f16dfe935b70732e5eb2a1886b42b4d68d9f48dd",
++      "contentVersion": "efa2bea8eaf039fa086734e7d96da769259c6fef",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -761,7 +793,7 @@
+       "uri": "consents/eula/v5/it.json"
+     },
+     {
+-      "contentVersion": "325e8c0484f52bf3c1a836b771d4d777c2a8fc69",
++      "contentVersion": "35f9f2d6c68af6cfce2e9a66eb622c7e3269f7a3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -769,7 +801,7 @@
+       "uri": "consents/eula/v5/ja.json"
+     },
+     {
+-      "contentVersion": "44fe6e425404bf0ee9f76f9780d38cfc4a3d5620",
++      "contentVersion": "1d22190d20127eb76eecc6863730549ed8be3b43",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -777,7 +809,7 @@
+       "uri": "consents/eula/v5/ko.json"
+     },
+     {
+-      "contentVersion": "b17e6e4d6ea33acfda8f6417fa28bf371f116bfe",
++      "contentVersion": "2aae266fa3deac3d1a8b4109f7f2b71f9f27e8e6",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -785,7 +817,7 @@
+       "uri": "consents/eula/v5/pl.json"
+     },
+     {
+-      "contentVersion": "dbe6b0d00ec4be0f597d4f8e5238198f5388e61b",
++      "contentVersion": "c6e40874cf3d9aea261d96b5ea913749a09e2abd",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -793,7 +825,7 @@
+       "uri": "consents/eula/v5/pt-BR.json"
+     },
+     {
+-      "contentVersion": "ca5e9789a731f81c95ce1de6245fce753e29cd42",
++      "contentVersion": "edd1c32a879a5af33b1a4dc465e5f976c8c1d689",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -801,7 +833,7 @@
+       "uri": "consents/eula/v5/ru.json"
+     },
+     {
+-      "contentVersion": "95ffc4a3af6ffff1b95b0281a25a60572e1dba81",
++      "contentVersion": "5dadff201f2740635519e15f2a3e7f0d40d293fa",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -809,7 +841,7 @@
+       "uri": "consents/eula/v5/th.json"
+     },
+     {
+-      "contentVersion": "6ffe513e1d8c06de14d5f8de830b593c99846701",
++      "contentVersion": "832ec74d81e8d3c33d6ff9487e82a45404011976",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -817,7 +849,7 @@
+       "uri": "consents/eula/v5/tr.json"
+     },
+     {
+-      "contentVersion": "a41c448dab5a15ad70a9720f2ceec663bbba1315",
++      "contentVersion": "fe40cafa25fc1f442181165eaf0043a48b292c21",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -825,7 +857,7 @@
+       "uri": "consents/eula/v5/zh-Hans.json"
+     },
+     {
+-      "contentVersion": "c6d7e8b1fdfaebb026beaf55fe68c5c4e8482d09",
++      "contentVersion": "0958082faaf36a4baec439f1d02c30976c3ffb47",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -833,7 +865,7 @@
+       "uri": "consents/eula/v5/zh-Hant.json"
+     },
+     {
+-      "contentVersion": "6fb102c7a1a8d67bef6bb68c5cfda508d48169cf",
++      "contentVersion": "408e119179f60ba7f351299dd38fa18cc46246bf",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -841,7 +873,7 @@
+       "uri": "consents/eula_psn_na/v6/definition.json"
+     },
+     {
+-      "contentVersion": "9c00aff998dfdf7883922e992525e616ed97f5fb",
++      "contentVersion": "e129c2f947d22c73d7a966916757afc1c4b5ab9e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -849,7 +881,7 @@
+       "uri": "consents/eula_psn_na/v6/de.json"
+     },
+     {
+-      "contentVersion": "28964b4a10b4e06b4aade13542c09dea74cc3545",
++      "contentVersion": "312bffa38a7e4404203d6fd150b5550290bd7ad5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -857,7 +889,7 @@
+       "uri": "consents/eula_psn_na/v6/en.json"
+     },
+     {
+-      "contentVersion": "4167ca5addc9f2fa00424066cfbb45018c1c035f",
++      "contentVersion": "b4ea160cfef30d7794aae50d276f4eeeacf0c7be",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -865,7 +897,7 @@
+       "uri": "consents/eula_psn_na/v6/es.json"
+     },
+     {
+-      "contentVersion": "4a66a9dfc2461625fb84fff8f1feae720aca004f",
++      "contentVersion": "87bb22c8dc4c979be0beae5aa1343350349b7fa5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -873,7 +905,7 @@
+       "uri": "consents/eula_psn_na/v6/es-MX.json"
+     },
+     {
+-      "contentVersion": "84ae1497b6ccb81a7ee01457ca41f770337c73e3",
++      "contentVersion": "9a70dde7bb48babe8f80758bc0ee8c075c378e6e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -881,7 +913,7 @@
+       "uri": "consents/eula_psn_na/v6/fr.json"
+     },
+     {
+-      "contentVersion": "1d6d5867a340086c65e0c30cc8452da7163ec683",
++      "contentVersion": "9892f8c9d263cdd7620419444174bf442087d785",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -889,7 +921,7 @@
+       "uri": "consents/eula_psn_na/v6/it.json"
+     },
+     {
+-      "contentVersion": "00b3c1b975e46a938de8913366e6306eaffa0233",
++      "contentVersion": "441859eab3117a1a15b1fa5fd7890a2733eb86b6",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -897,7 +929,7 @@
+       "uri": "consents/eula_psn_na/v6/ja.json"
+     },
+     {
+-      "contentVersion": "245a2478def4f2db68036c0275df4ab93cbb0c0b",
++      "contentVersion": "d4e9ff8d1f9f90bb9a57f8749f11c6f367a5806d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -905,7 +937,7 @@
+       "uri": "consents/eula_psn_na/v6/ko.json"
+     },
+     {
+-      "contentVersion": "24149638c46f4d5a5ebddd46969cd445d44c88a7",
++      "contentVersion": "f8d17d0fd43674a2f6bf46ce95bcc5c76142140c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -913,7 +945,7 @@
+       "uri": "consents/eula_psn_na/v6/pl.json"
+     },
+     {
+-      "contentVersion": "a127e00435d476a0ef37f22dba085bf32ffd00a7",
++      "contentVersion": "234103692c51c6a4bbaa48412edaaa6f71edc5ae",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -921,7 +953,7 @@
+       "uri": "consents/eula_psn_na/v6/pt-BR.json"
+     },
+     {
+-      "contentVersion": "4e8691f0d496a475b9434b2ff1b503b4ec724e7c",
++      "contentVersion": "728aab01128b3e141c4ce3e82bc716cc86a32e5e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -929,7 +961,7 @@
+       "uri": "consents/eula_psn_na/v6/ru.json"
+     },
+     {
+-      "contentVersion": "951b0d2bc82b4e1702ea6c41c5490ffe32191733",
++      "contentVersion": "131307afd7d6098f496d284677ad7ec5ab9fdeed",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -937,7 +969,7 @@
+       "uri": "consents/eula_psn_na/v6/th.json"
+     },
+     {
+-      "contentVersion": "05cc7c04d0a10a2e62c1bcd4f605185ff57d55e5",
++      "contentVersion": "5a9118841605576fde1b085ff3b42abd4cdc413f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -945,7 +977,7 @@
+       "uri": "consents/eula_psn_na/v6/tr.json"
+     },
+     {
+-      "contentVersion": "617a6d211b5b82e5ee0a1929bc98f609588ed30f",
++      "contentVersion": "7585b59f0c037438a34e6238e0e91e43f7d06066",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -953,7 +985,7 @@
+       "uri": "consents/eula_psn_na/v6/zh-Hans.json"
+     },
+     {
+-      "contentVersion": "f46bd6f4e9f310232bfc49219003e931eaf09809",
++      "contentVersion": "ea1599e3cb38a6acbffcf423488ce86cc4a2e139",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -961,7 +993,7 @@
+       "uri": "consents/eula_psn_na/v6/zh-Hant.json"
+     },
+     {
+-      "contentVersion": "0e7e4f0b6f937b2ac9ed95d63ac12d8310503263",
++      "contentVersion": "fc7cbfcf28ff4bfd9a95ff75a10e5152af619172",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -969,7 +1001,7 @@
+       "uri": "consents/eula_psn_eu/v6/definition.json"
+     },
+     {
+-      "contentVersion": "48994ce855e2ca70db0b67970fd79cf7b5058be1",
++      "contentVersion": "10e4d143bce871a92b30c00ef8122743fd2b00f1",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -977,7 +1009,7 @@
+       "uri": "consents/eula_psn_eu/v6/de.json"
+     },
+     {
+-      "contentVersion": "1dead8bfad1a279f34a7068505909b07affac632",
++      "contentVersion": "ca23eb6fb4cce54714ce4388c643b5058318feee",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -985,7 +1017,7 @@
+       "uri": "consents/eula_psn_eu/v6/en.json"
+     },
+     {
+-      "contentVersion": "8dc52aa09a9b5207807f595c734f16bd6170dd83",
++      "contentVersion": "32347a5bb1a72d8703f787fc1e6667d7daa12fdf",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -993,7 +1025,7 @@
+       "uri": "consents/eula_psn_eu/v6/es.json"
+     },
+     {
+-      "contentVersion": "82855e94c977abfc9fa30abcb404122a5d912ebb",
++      "contentVersion": "a64dccbea4a8d5ed45aa9a012239d30b424eac4f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1001,7 +1033,7 @@
+       "uri": "consents/eula_psn_eu/v6/es-MX.json"
+     },
+     {
+-      "contentVersion": "9a8ff5566d72832818c366b1284bbe2bd2b5b2bc",
++      "contentVersion": "136f435627cd556d81ea7d91d10628f9acc8c08b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1009,7 +1041,7 @@
+       "uri": "consents/eula_psn_eu/v6/fr.json"
+     },
+     {
+-      "contentVersion": "57c89caf861637341bf834db3069d9c9a05d8603",
++      "contentVersion": "4ff08021585940d6d503b448e7712adfa6aeb6c8",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1017,7 +1049,7 @@
+       "uri": "consents/eula_psn_eu/v6/it.json"
+     },
+     {
+-      "contentVersion": "096af1244b440bc14dece5fd85714566a6d061df",
++      "contentVersion": "f5a40dbe49327716d416262f979942f64d85cf43",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1025,7 +1057,7 @@
+       "uri": "consents/eula_psn_eu/v6/ja.json"
+     },
+     {
+-      "contentVersion": "43f551c44752a87a268a40fd72d6db9ab330efc9",
++      "contentVersion": "0c751d3cb106d857c81144ee92c93482c4160c7f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1033,7 +1065,7 @@
+       "uri": "consents/eula_psn_eu/v6/ko.json"
+     },
+     {
+-      "contentVersion": "8adbe175d2d99c0339625e1f0008416b9e05eaf0",
++      "contentVersion": "da644160047e6a814ddbe25ef2095a2b640f732a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1041,7 +1073,7 @@
+       "uri": "consents/eula_psn_eu/v6/pl.json"
+     },
+     {
+-      "contentVersion": "56f134b9875cc0cd695d14518d0a7e6453b01edd",
++      "contentVersion": "ebbfd9bfc431ad5722c48f0a72285ce3dd8b2e39",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1049,7 +1081,7 @@
+       "uri": "consents/eula_psn_eu/v6/pt-BR.json"
+     },
+     {
+-      "contentVersion": "8e88681814cae074de7e92e4eed601c5b2a14717",
++      "contentVersion": "12e975a2e37e8407f2b802461754935a293bc7c3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1057,7 +1089,7 @@
+       "uri": "consents/eula_psn_eu/v6/ru.json"
+     },
+     {
+-      "contentVersion": "8cc81f595f820b4b30547cd23e1187e0991545d8",
++      "contentVersion": "7c3b10cf95af881f7861c2dcb98b69bbf02fabb3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1065,7 +1097,7 @@
+       "uri": "consents/eula_psn_eu/v6/th.json"
+     },
+     {
+-      "contentVersion": "fb02dc3694fa281063883e8ed092e523e8a85944",
++      "contentVersion": "39dbf117a6f741d38ad04b246d7d933b68a000eb",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1073,7 +1105,7 @@
+       "uri": "consents/eula_psn_eu/v6/tr.json"
+     },
+     {
+-      "contentVersion": "d9119f888fac5662a2cf23c93ac3aba8ad942d4f",
++      "contentVersion": "5cd437fde623b056b12344c54df3b2498bab50ec",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1081,7 +1113,7 @@
+       "uri": "consents/eula_psn_eu/v6/zh-Hans.json"
+     },
+     {
+-      "contentVersion": "3d60912150a492356e927ce7f7df6a358c960af9",
++      "contentVersion": "b5983a728e9a6027ea930af1ca99aa0808659b77",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1089,7 +1121,7 @@
+       "uri": "consents/eula_psn_eu/v6/zh-Hant.json"
+     },
+     {
+-      "contentVersion": "6e7b794182c9a5ce54427aaa1739ee07dd2d0808",
++      "contentVersion": "16cee879ed60906090f042ecb077c74c2146b48e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1097,7 +1129,7 @@
+       "uri": "consents/privacy/v4/definition.json"
+     },
+     {
+-      "contentVersion": "798690e0a3dba8d5485462dec5b17f8d9efd1fbb",
++      "contentVersion": "4b6927f77d90ad273577e891d7ba9b836e2616a0",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1105,7 +1137,7 @@
+       "uri": "consents/privacy/v4/de.json"
+     },
+     {
+-      "contentVersion": "26f8979a538232494fba53b79eddba414438bebc",
++      "contentVersion": "7c3ce53d2e42c6e830aed3b3bfb70d6b26d1b557",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1113,7 +1145,7 @@
+       "uri": "consents/privacy/v4/en.json"
+     },
+     {
+-      "contentVersion": "e5d1b254c07d1984be7b19787b0e22d111093f7f",
++      "contentVersion": "bb6d5957040c2116ec204691a5a5b7bfbf816a1a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1121,7 +1153,7 @@
+       "uri": "consents/privacy/v4/es.json"
+     },
+     {
+-      "contentVersion": "a1ef53a3368bf53e4eecf52a15c6982dbf6a83ae",
++      "contentVersion": "e45c87a10738d84459caca1c601f70f24aff44e9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1129,7 +1161,7 @@
+       "uri": "consents/privacy/v4/es-MX.json"
+     },
+     {
+-      "contentVersion": "fdb21e0a66fbe5537a8bcfd46ba4974dc03b7c2a",
++      "contentVersion": "04ef93b7bc4103e35c761fab4708ccc42b0326c4",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1137,7 +1169,7 @@
+       "uri": "consents/privacy/v4/fr.json"
+     },
+     {
+-      "contentVersion": "c06d6371d06d1228ca18a1c1e2b28aeb240f07b5",
++      "contentVersion": "f236d6291086d307b9c941dd2a4c31b3af3d3304",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1145,7 +1177,7 @@
+       "uri": "consents/privacy/v4/it.json"
+     },
+     {
+-      "contentVersion": "207630e9ac30f1ec1dd5fed8319fb593f029946d",
++      "contentVersion": "04e65ef47a2b050b0a00fffe2cedd4eae82cd662",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1153,7 +1185,7 @@
+       "uri": "consents/privacy/v4/ja.json"
+     },
+     {
+-      "contentVersion": "abadaca5d69a63b37b2a21f01531d324f0dd7453",
++      "contentVersion": "286cfc4a7ea7174cabb115dedc6afb52d9a6d9f7",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1161,7 +1193,7 @@
+       "uri": "consents/privacy/v4/ko.json"
+     },
+     {
+-      "contentVersion": "3e968a58a587935285591318178fbca955fbff52",
++      "contentVersion": "eba35954c98a3b80c402d526a96c76d32ebe3093",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1169,7 +1201,7 @@
+       "uri": "consents/privacy/v4/pl.json"
+     },
+     {
+-      "contentVersion": "43b4954d362c0f765db603c6b2a31fe687953992",
++      "contentVersion": "c07f94c0162df3ab7c394279193515c5ce438d63",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1177,7 +1209,7 @@
+       "uri": "consents/privacy/v4/pt-BR.json"
+     },
+     {
+-      "contentVersion": "c8f391e5f7e60ea3ea0e913d481d33e5a4a466f9",
++      "contentVersion": "8fcb1278505d443c39026f50f9d348e74486f634",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1185,7 +1217,7 @@
+       "uri": "consents/privacy/v4/ru.json"
+     },
+     {
+-      "contentVersion": "c14d6a6bd85411bb8841836ce0575bf942d84618",
++      "contentVersion": "ca8c86111f264748ce6b7f5c47c93afaf5fbebce",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1193,7 +1225,7 @@
+       "uri": "consents/privacy/v4/th.json"
+     },
+     {
+-      "contentVersion": "f81f7bf3415b13c2a23e3358aead5b66aa7aa927",
++      "contentVersion": "a8360da880e44fde78bd364af0d295db679d4298",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1201,7 +1233,7 @@
+       "uri": "consents/privacy/v4/tr.json"
+     },
+     {
+-      "contentVersion": "21cbc4e001cb4358133893e0213cd44d13a7d27d",
++      "contentVersion": "ed303501415a7f0770c34ef548b6f15545fb3ef3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1209,7 +1241,7 @@
+       "uri": "consents/privacy/v4/zh-Hans.json"
+     },
+     {
+-      "contentVersion": "68e7c1a12be799e5471be29df2ec5a50a5b9fd9f",
++      "contentVersion": "ffb380468d7c3cf0cb7355fc0e25e2e3afb2622b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1217,7 +1249,7 @@
+       "uri": "consents/privacy/v4/zh-Hant.json"
+     },
+     {
+-      "contentVersion": "e18c42e392ff826111420bceeea61d0f21357620",
++      "contentVersion": "41578e08e944849c2ee0d6fff3fa8634cae720cf",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1225,7 +1257,7 @@
+       "uri": "consents/marketing/v2/definition.json"
+     },
+     {
+-      "contentVersion": "57814c28ab54f1b5928504c9e22b3b0265a89a14",
++      "contentVersion": "ebbccf67dd9b2fccc377e946b357dea76567816b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1233,7 +1265,7 @@
+       "uri": "consents/marketing/v2/de.json"
+     },
+     {
+-      "contentVersion": "aa3eccb1dfdcfe9353d265e31d1626bfa2e277e8",
++      "contentVersion": "e2ff03b5c96ee72892db36472d7652c124a3813a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1241,7 +1273,7 @@
+       "uri": "consents/marketing/v2/en.json"
+     },
+     {
+-      "contentVersion": "c4c460a2b5ca9826ea865a10e6be9971ed5ba6b3",
++      "contentVersion": "cb07c8c082792f93194f40db879246473abf9f6d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1249,7 +1281,7 @@
+       "uri": "consents/marketing/v2/es.json"
+     },
+     {
+-      "contentVersion": "e6b29e02a512d945ab6ca30072f208d491bd28ae",
++      "contentVersion": "68cf0488605e001c4b1b9eafea3ab1d72f836ecf",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1257,7 +1289,7 @@
+       "uri": "consents/marketing/v2/es-MX.json"
+     },
+     {
+-      "contentVersion": "79d6ed5c985dec72c3f4d4a0ade7c4046225bdfb",
++      "contentVersion": "88cdc283680e595acee40ac358f53174d5ebf6e0",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1265,7 +1297,7 @@
+       "uri": "consents/marketing/v2/fr.json"
+     },
+     {
+-      "contentVersion": "f029465774a4816fa796fb4e4433316ca222843b",
++      "contentVersion": "e0bc0a8c821d339edb7e301b5d543a9f41ec9aa0",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1273,7 +1305,7 @@
+       "uri": "consents/marketing/v2/it.json"
+     },
+     {
+-      "contentVersion": "a6616d523525f61844239de9452399a7d6e546bc",
++      "contentVersion": "4f2422dd10386aa31530092d8ee839f4b9beada2",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1281,7 +1313,7 @@
+       "uri": "consents/marketing/v2/ja.json"
+     },
+     {
+-      "contentVersion": "9eb80490a69a5dcb2ea29aeef9a1b74cca166ab4",
++      "contentVersion": "f4b966177ec2df4f1b44d45ccb657adef9600fd4",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1289,7 +1321,7 @@
+       "uri": "consents/marketing/v2/ko.json"
+     },
+     {
+-      "contentVersion": "3f2e2b085fef27486338b642ebca2676dbcf7b65",
++      "contentVersion": "71819ceae5c3fb5d22b155ed6d81888c0e93e71b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1297,7 +1329,7 @@
+       "uri": "consents/marketing/v2/pl.json"
+     },
+     {
+-      "contentVersion": "798d0977ec0c1815268f4cba9201b0e467e1a833",
++      "contentVersion": "f5c1c627dfcfb965d949b139629b7e688e2844ad",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1305,7 +1337,7 @@
+       "uri": "consents/marketing/v2/pt-BR.json"
+     },
+     {
+-      "contentVersion": "7b2232e3d76e9dc7096c5084de97a980f60ec8d6",
++      "contentVersion": "2fb4ea90c0d1fec6ef3b6287e8d5ca501ad0b893",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1313,7 +1345,7 @@
+       "uri": "consents/marketing/v2/ru.json"
+     },
+     {
+-      "contentVersion": "6f29cb3a9527a02e20c7df742cf00aaefd2fdc83",
++      "contentVersion": "cc325ff674d5ab153ef9f529cb89e7109dee25d9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1321,7 +1353,7 @@
+       "uri": "consents/marketing/v2/th.json"
+     },
+     {
+-      "contentVersion": "d27aa68277121643e09cf865fd5abba208e29dc4",
++      "contentVersion": "8cc1811c0b9936aa8904cc8388c7bbd30cee5152",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1329,7 +1361,7 @@
+       "uri": "consents/marketing/v2/tr.json"
+     },
+     {
+-      "contentVersion": "6a5db75d00b9c1297b36305ba6ff966b475edbd5",
++      "contentVersion": "73487f687a89ea4e566494aaecede7e1f6ce6f55",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1337,7 +1369,7 @@
+       "uri": "consents/marketing/v2/zh-Hans.json"
+     },
+     {
+-      "contentVersion": "0e6587bd435e8a062d68e4408e817f5fa54fe3a1",
++      "contentVersion": "87ae5232de70f9ad081fa0e4f93458e1cfcda61f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1345,7 +1377,7 @@
+       "uri": "consents/marketing/v2/zh-Hant.json"
+     },
+     {
+-      "contentVersion": "252f2032bb161d825c67e08f727cad5a668854a6",
++      "contentVersion": "d445df6f5c738556b2df4180fb5aa5ecf41b6863",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1353,7 +1385,7 @@
+       "uri": "specialEventsContent.json"
+     },
+     {
+-      "contentVersion": "5c69205ec526338bc57ee7f3d84552b2f9791638",
++      "contentVersion": "fb137fbb2b117c58467a2095d7d450b29de02a2c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1361,7 +1393,7 @@
+       "uri": "randomRewards.json"
+     },
+     {
+-      "contentVersion": "901c1a5f8dc8e54088746ca173e6c17a899005a1",
++      "contentVersion": "e24d997a260774ccacedc69162c98e3eeed95384",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1369,7 +1401,7 @@
+       "uri": "emblemTunable.json"
+     },
+     {
+-      "contentVersion": "777cdf9c6f80a49006e3db9ba4d7b5f82b68ef82",
++      "contentVersion": "af1d923d299c3cedcd009fa5c04053bf34c8d0fc",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1377,7 +1409,7 @@
+       "uri": "ranksThresholds.json"
+     },
+     {
+-      "contentVersion": "14184bb8b8c3cba1a9f495825e33f6c33d2bddf0",
++      "contentVersion": "78ab1ca63d60df811a790bf31538204225371e97",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1385,7 +1417,7 @@
+       "uri": "itemsKillswitch.json"
+     },
+     {
+-      "contentVersion": "059f1942cffdb3a62bcd013db16304414216f69a",
++      "contentVersion": "7c316bf7d857d8b254861dd9e25ee2fcf309e6c5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1393,7 +1425,7 @@
+       "uri": "cinematics.json"
+     },
+     {
+-      "contentVersion": "5f4b1d078c96a7c5b8d65330a17e6c2716a1a694",
++      "contentVersion": "ddaa1f73e12a480e09687e3e687b7a4bd2773ae8",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1401,7 +1433,7 @@
+       "uri": "featureLocks.json"
+     },
+     {
+-      "contentVersion": "2f03b2ccd90a941e6e56353ce4e59bebcb446d12",
++      "contentVersion": "271da1a653f655e0142872177aeedbca00f5984c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1409,7 +1441,7 @@
+       "uri": "gameplayTunables.json"
+     },
+     {
+-      "contentVersion": "b3d1d6376ceb8520db31a944c15d2b9ab606f81b",
++      "contentVersion": "91030d5852035945db734eb2eb38e8494786f56f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1417,7 +1449,7 @@
+       "uri": "contentSchedule.json"
+     },
+     {
+-      "contentVersion": "eb83aab32fe5ce2c06dfd10c4d47373038b5f4a4",
++      "contentVersion": "2d0b4b378b05616552e1853feee970afccb8b164",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1425,7 +1457,7 @@
+       "uri": "crossPromoCampaigns.json"
+     },
+     {
+-      "contentVersion": "d6b0d08e49cdc6e8b2da01d26c245021cf2d8c09",
++      "contentVersion": "b107c5ae95e7d379da2fb37bf406773fe0569219",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1433,7 +1465,7 @@
+       "uri": "collectionsCampaigns.json"
+     },
+     {
+-      "contentVersion": "b259ea38e30e4a8a7fa0935191b0207d7497a05c",
++      "contentVersion": "02c2c8b4d4be132ecec8ed38a7ad0f6e59262411",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1441,7 +1473,7 @@
+       "uri": "collections.json"
+     },
+     {
+-      "contentVersion": "c8703a5db861b17caa06fe179415a82842495193",
++      "contentVersion": "4bcd74b214444ef37f8a34a1729bdf31bbd9e801",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1449,7 +1481,7 @@
+       "uri": "narrativeCollections.json"
+     },
+     {
+-      "contentVersion": "78b45ca7352469d929732104f9b69773cdf060c7",
++      "contentVersion": "ba108f725edd9975bee1f82e863030957f30f3e5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1457,7 +1489,7 @@
+       "uri": "loadingText/specialEventsLoadingText_en.json"
+     },
+     {
+-      "contentVersion": "b76342269b6eb4c23ba4fd0efc961825f8638312",
++      "contentVersion": "d0cefc7ccfc3cf441a6410e0ed74aedcf995e652",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1465,7 +1497,7 @@
+       "uri": "loadingText/specialEventsLoadingText_de.json"
+     },
+     {
+-      "contentVersion": "0cec53cd153572d62cf46ea6d772e8d0b02f7038",
++      "contentVersion": "19cf03a7979d60de2bc638c4cc9d33b8f208a686",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1473,7 +1505,7 @@
+       "uri": "loadingText/specialEventsLoadingText_es.json"
+     },
+     {
+-      "contentVersion": "d7d72b54a0a3d59b2a9d68954462ce78161350b5",
++      "contentVersion": "8b758f6b17e2f683bc384b62d9e150ad3c422a75",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1481,7 +1513,7 @@
+       "uri": "loadingText/specialEventsLoadingText_es-MX.json"
+     },
+     {
+-      "contentVersion": "cdc282f97b502d8f9c82eee54d2d9623560d6627",
++      "contentVersion": "b657f8c6dd3d8c25852b1ea36db16b3c4042b78f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1489,7 +1521,7 @@
+       "uri": "loadingText/specialEventsLoadingText_fr.json"
+     },
+     {
+-      "contentVersion": "e7b2a08420ef4089fa1b7482b10a6670a7760a40",
++      "contentVersion": "c6492374dc456c08daf74395148545a8de7fd158",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1497,7 +1529,7 @@
+       "uri": "loadingText/specialEventsLoadingText_it.json"
+     },
+     {
+-      "contentVersion": "46edc459516f049faf7148b37a15351efb66a4eb",
++      "contentVersion": "68643f51cfeb18c914eacedad1547dd032270c7c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1505,7 +1537,7 @@
+       "uri": "loadingText/specialEventsLoadingText_ja.json"
+     },
+     {
+-      "contentVersion": "ea11a48c41bb2a2aafb85688e194ee873ecd8d70",
++      "contentVersion": "1abcb8d8d32edfbedb4f7e4909a8e41e313f612b",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1513,7 +1545,7 @@
+       "uri": "loadingText/specialEventsLoadingText_ko.json"
+     },
+     {
+-      "contentVersion": "b9c93806c4a2acfa34a6b7d6755d4364c40ebf44",
++      "contentVersion": "897f1fb924062edd980bc60fc5dce3910da6543d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1521,7 +1553,7 @@
+       "uri": "loadingText/specialEventsLoadingText_pl.json"
+     },
+     {
+-      "contentVersion": "feb45a04a609386fe1478036473b5036976811e7",
++      "contentVersion": "c99fbd73adf4d2378a76882a21041ee9ddd4aed3",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1529,7 +1561,7 @@
+       "uri": "loadingText/specialEventsLoadingText_pt-BR.json"
+     },
+     {
+-      "contentVersion": "13364c14777763f8d5e1b874e15a0ccfea33f71b",
++      "contentVersion": "17a2ccac426418744f141392c6b9fbd859819aff",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1537,7 +1569,7 @@
+       "uri": "loadingText/specialEventsLoadingText_ru.json"
+     },
+     {
+-      "contentVersion": "5294d3293d4182b3aed6e5febf51b5d66de52567",
++      "contentVersion": "d41418b6f8493c0fd89ce1a260388b20bce19a8e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1545,7 +1577,7 @@
+       "uri": "loadingText/specialEventsLoadingText_th.json"
+     },
+     {
+-      "contentVersion": "f24d6b9531d6b2edf1301048bce4a21176d817f3",
++      "contentVersion": "d7ad389e59d9a63d20144c99120fa0e195140259",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1553,7 +1585,7 @@
+       "uri": "loadingText/specialEventsLoadingText_tr.json"
+     },
+     {
+-      "contentVersion": "37b03ba3be1a74d6ef324dde1fc16435162a6008",
++      "contentVersion": "01288c51c7e7de812ce2df362f6269436c205bed",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1561,7 +1593,7 @@
+       "uri": "loadingText/specialEventsLoadingText_zh-Hans.json"
+     },
+     {
+-      "contentVersion": "5ec416a980fa058474c13082f0cbe63f871172e4",
++      "contentVersion": "b032351668ec5b20969415f79ed8ed83b9d5366a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1569,7 +1601,7 @@
+       "uri": "loadingText/specialEventsLoadingText_zh-Hant.json"
+     },
+     {
+-      "contentVersion": "08f2df8136468bc7cefc77947238d4e073dc0b50",
++      "contentVersion": "ec58434a9415ec9bc66724dcce5f04f46b40a2eb",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1577,7 +1609,7 @@
+       "uri": "challengeLocs/challengeText_en.json"
+     },
+     {
+-      "contentVersion": "08cf5abfd63ad99efa5bb768727fdeaf7b2d358e",
++      "contentVersion": "3594f3fce093acb945ac220207ecbb9a3d557f1a",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1585,7 +1617,7 @@
+       "uri": "challengeLocs/challengeText_de.json"
+     },
+     {
+-      "contentVersion": "d5ef47802a0284260c0d78d001f85de68dd236a3",
++      "contentVersion": "c7c154e8df3c5c94630a7d3c2f9c6d498b3bd662",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1593,7 +1625,7 @@
+       "uri": "challengeLocs/challengeText_es.json"
+     },
+     {
+-      "contentVersion": "e3f2c3e92f4e1cd817b5351c2e5140649bdb3c3f",
++      "contentVersion": "8666c3f5b639bdcb6014654826e05b8863add6b9",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1601,7 +1633,7 @@
+       "uri": "challengeLocs/challengeText_es-MX.json"
+     },
+     {
+-      "contentVersion": "13605433f89fa99a7a1b4556319ba2dacf670924",
++      "contentVersion": "c8fc2ae14b75fbe3cc565a214432fd79725f5a78",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1609,7 +1641,7 @@
+       "uri": "challengeLocs/challengeText_fr.json"
+     },
+     {
+-      "contentVersion": "d383df9e46f235e3702d7142193e84f566530c1d",
++      "contentVersion": "64a913345cc5c2e1f4e48cd87855b451edaad84d",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1617,7 +1649,7 @@
+       "uri": "challengeLocs/challengeText_it.json"
+     },
+     {
+-      "contentVersion": "abdf3f0ab7b2aa7bcfc7d93b193d9409accfb14a",
++      "contentVersion": "33f09db975c24bb4c44d636d2f6ec463e11e04d5",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1625,7 +1657,7 @@
+       "uri": "challengeLocs/challengeText_ja.json"
+     },
+     {
+-      "contentVersion": "808bf164a2851912df9e29e996b8fb3988a4a73d",
++      "contentVersion": "8bb6d8b0fb0f6fe755147ac290239db469c208fa",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1633,7 +1665,7 @@
+       "uri": "challengeLocs/challengeText_ko.json"
+     },
+     {
+-      "contentVersion": "20e032be757e51b14c3cfa01ddd2898ee80c6ec3",
++      "contentVersion": "7bcee6762ff0d5d3f5e95e272932bb7c20d9861c",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1641,7 +1673,7 @@
+       "uri": "challengeLocs/challengeText_pl.json"
+     },
+     {
+-      "contentVersion": "78cfdc5975a4b2e68ee4e652309d5b48983358ec",
++      "contentVersion": "ae80cfcf7d38a7baf48151375f7bd0972a16becf",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1649,7 +1681,7 @@
+       "uri": "challengeLocs/challengeText_pt-BR.json"
+     },
+     {
+-      "contentVersion": "184318d55a956f27aa6b87c66bd740239fa2b510",
++      "contentVersion": "e69ecea7f4cc8ab2516e77abe3a6bbd153c5b98e",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1657,7 +1689,7 @@
+       "uri": "challengeLocs/challengeText_ru.json"
+     },
+     {
+-      "contentVersion": "0a35bb53344336d3ae8a7de966f0f63369f1cfd4",
++      "contentVersion": "708af3a6b753d6aa4f9d76ec425541f925d82d13",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1665,7 +1697,7 @@
+       "uri": "challengeLocs/challengeText_th.json"
+     },
+     {
+-      "contentVersion": "bcd93e22ec6aa9f823ca60180785f08c2c498921",
++      "contentVersion": "df53074038dab0d67bef9ab4673a974c006dd90f",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1673,7 +1705,7 @@
+       "uri": "challengeLocs/challengeText_tr.json"
+     },
+     {
+-      "contentVersion": "da67dbfdc04fcd7a6dca5d1af6f30faaa58f6f53",
++      "contentVersion": "c408ea279fc1fd1f2b12e1c0539bf3cac93e6f51",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",
+@@ -1681,7 +1713,7 @@
+       "uri": "challengeLocs/challengeText_zh-Hans.json"
+     },
+     {
+-      "contentVersion": "d98224674670180e2c11bf7c1feec310d41a4a3b",
++      "contentVersion": "d52452d6d2bc44fd0e653a7150b16579226bc947",
+       "downloadStrategy": "preferRemote",
+       "enableChecksum": true,
+       "packagedPath": "",

@@ -36,6 +36,32 @@ Built 2026-12-07 19:49 UTC · **+0** added · **~2** modified · **−0** remove
 
 Built 2026-12-04 20:26 UTC · no content changes
 
+## [10.3.2_4050176live](versions/10.3.2_4050176live/CHANGES.md)
+
+Built 2026-12-04 18:54 UTC · **+2** added · **~23** modified · **−0** removed
+
+- ~ [`GameConfigs.json`](versions/10.3.2_4050176live/diffs/GameConfigs.json.diff)
+- ~ [`catalog.json`](versions/10.3.2_4050176live/diffs/catalog.json.diff)
+- ~ [`challengeLocs/challengeText_de.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_de.json.diff)
+- ~ [`challengeLocs/challengeText_en.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_en.json.diff)
+- ~ [`challengeLocs/challengeText_es-MX.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_es-MX.json.diff)
+- ~ [`challengeLocs/challengeText_es.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_es.json.diff)
+- ~ [`challengeLocs/challengeText_fr.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_fr.json.diff)
+- ~ [`challengeLocs/challengeText_it.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_it.json.diff)
+- ~ [`challengeLocs/challengeText_ja.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_ja.json.diff)
+- ~ [`challengeLocs/challengeText_ko.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_ko.json.diff)
+- ~ [`challengeLocs/challengeText_pl.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_pl.json.diff)
+- ~ [`challengeLocs/challengeText_pt-BR.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_pt-BR.json.diff)
+- ~ [`challengeLocs/challengeText_ru.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_ru.json.diff)
+- ~ [`challengeLocs/challengeText_th.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_th.json.diff)
+- ~ [`challengeLocs/challengeText_tr.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_tr.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hans.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_zh-Hans.json.diff)
+- ~ [`challengeLocs/challengeText_zh-Hant.json`](versions/10.3.2_4050176live/diffs/challengeLocs/challengeText_zh-Hant.json.diff)
+- ~ [`challengeSets.json`](versions/10.3.2_4050176live/diffs/challengeSets.json.diff)
+- ~ [`collections.json`](versions/10.3.2_4050176live/diffs/collections.json.diff)
+- ~ [`dynamicContent/DynamicContent.json`](versions/10.3.2_4050176live/diffs/dynamicContent/DynamicContent.json.diff)
+- … and 5 more in [CHANGES.md](versions/10.3.2_4050176live/CHANGES.md)
+
 ## [10.3.1_4049654live](versions/10.3.1_4049654live/CHANGES.md)
 
 Built 2026-12-04 15:16 UTC · **+0** added · **~15** modified · **−0** removed

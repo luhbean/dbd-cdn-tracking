@@ -10,12 +10,6 @@ An automatically updated archive of Dead by Daylight's **live** CDN content. Eve
 
 **0** added · **0** modified · **0** removed, compared with `10.3.0_4057132live`.
 
-## Coming up
-
-These newer builds are live but their decryption key hasn't been published yet. They'll appear here automatically once it is:
-
-- `10.3.2_4057144live` · built 2026-12-07 19:52 UTC
-
 ## Browse
 
 | | |
@@ -36,7 +30,7 @@ Everything listed in `DynamicContent.json` for each version, plus the core confi
 - **Localized text:** EULA, consents, news and other text in every language
 - **Images:** banners and other artwork served from the CDN
 
-681 versions tracked so far.
+682 versions tracked so far.
 
 ---
 

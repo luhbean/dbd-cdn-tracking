@@ -1,6 +1,6 @@
-# Latest live content · 10.3.0_4057132live
+# Latest live content · 10.3.0_4060529live
 
-Built 2026-12-07 19:51 UTC · [what changed in this version](../versions/10.3.0_4057132live/CHANGES.md) · [← back](../README.md)
+Built 2026-12-08 15:37 UTC · [what changed in this version](../versions/10.3.0_4060529live/CHANGES.md) · [← back](../README.md)
 
 This folder always holds the newest version. Its commit history shows every change from one version to the next.
 

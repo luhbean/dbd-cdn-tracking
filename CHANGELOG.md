@@ -2,6 +2,10 @@
 
 Every tracked **live** content version, newest first. [← back](README.md)
 
+## [10.3.0_4060529live](versions/10.3.0_4060529live/CHANGES.md)
+
+Built 2026-12-08 15:37 UTC · no content changes
+
 ## [10.3.0_4057132live](versions/10.3.0_4057132live/CHANGES.md)
 
 Built 2026-12-07 19:51 UTC · **+8** added · **~6** modified · **−0** removed
